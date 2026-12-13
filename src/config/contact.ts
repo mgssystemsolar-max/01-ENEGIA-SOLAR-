@@ -1,7 +1,5 @@
 export const WHATSAPP_PRIMARY = '5588988360143';
-export const WHATSAPP_SECONDARY = '5588981098610';
 export const WHATSAPP_PRIMARY_DISPLAY = '(88) 98836-0143';
-export const WHATSAPP_SECONDARY_DISPLAY = '(88) 98109-8610';
 export const SERVICE_AREAS = [
   'Juazeiro do Norte',
   'Crato',
