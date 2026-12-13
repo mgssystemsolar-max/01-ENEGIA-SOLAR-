@@ -43,11 +43,6 @@ export default function Footer() {
               </a>
             </p>
             <p>
-              <a href="tel:+5588981098610" className="hover:text-solar-orange transition flex items-center justify-center md:justify-start gap-2">
-                <i className="fab fa-whatsapp text-solar-orange"></i> (88) 98109-8610
-              </a>
-            </p>
-            <p>
               <a
                 href="https://www.google.com/maps/search/?api=1&query=Rua+Mozart+Cardoso+de+Alencar%2C+Novo+Juazeiro%2C+Juazeiro+do+Norte+-+CE%2C+63030-612"
                 target="_blank"
