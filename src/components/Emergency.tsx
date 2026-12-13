@@ -61,23 +61,11 @@ export default function Emergency() {
               >
                 <i className="fab fa-whatsapp text-3xl"></i>
                 <div className="flex flex-col items-start leading-none">
-                  <span className="text-xs font-medium opacity-90 uppercase tracking-wider mb-1">Plantão 1</span>
+                  <span className="text-xs font-medium opacity-90 uppercase tracking-wider mb-1">Plantão 24h</span>
                   <span>(88) 98836-0143</span>
                 </div>
               </a>
 
-              <a 
-                href="https://wa.me/5588981098610?text=Ol%C3%A1%2C%20MgS%20System%20Solar!%20Preciso%20de%20atendimento%20de%20urg%C3%AAncia.%20Meu%20inversor%2Fsistema%20apresenta%20o%20seguinte%20problema%3A%20" 
-                target="_blank" 
-                rel="noopener noreferrer"
-                className="flex-1 inline-flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#128C7E] text-white px-6 py-4 rounded-xl font-bold text-lg shadow-lg shadow-green-900/20 hover:shadow-green-900/40 transition-all transform hover:-translate-y-1 group"
-              >
-                <i className="fab fa-whatsapp text-3xl"></i>
-                <div className="flex flex-col items-start leading-none">
-                  <span className="text-xs font-medium opacity-90 uppercase tracking-wider mb-1">Plantão 2</span>
-                  <span>(88) 98109-8610</span>
-                </div>
-              </a>
             </div>
             <p className="text-xs text-gray-500 mt-4 font-medium">
               Atendimento comercial: segunda a sexta, das 8h às 18h. Urgência/emergência: 24 horas. Em caso de incêndio, acione primeiro o Corpo de Bombeiros pelo 193. Disponibilidade e taxa de urgência conforme rota e diagnóstico.
