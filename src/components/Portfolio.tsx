@@ -1,11 +1,7 @@
-import React, { useState, useRef, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import MysteryButton from './MysteryButton';
 import PortfolioMap from './PortfolioMap';
-import { saveProjectsToDB, loadProjectsFromDB } from '../utils/db';
-
-interface PortfolioProps {
-  isAdmin: boolean;
-}
+import { loadProjectsFromDB } from '../utils/db';
 
 interface Project {
   img: string;
@@ -14,10 +10,7 @@ interface Project {
   type?: string;
 }
 
-export default function Portfolio({ isAdmin }: PortfolioProps) {
-  const fileInputRef = useRef<HTMLInputElement>(null);
-  const [toast, setToast] = useState<{ show: boolean, message: string } | null>(null);
-  const [isUploading, setIsUploading] = useState(false);
+export default function Portfolio() {
   const [selectedCity, setSelectedCity] = useState<string | null>(null);
   const [selectedType, setSelectedType] = useState<string>('Todos');
   const [projects, setProjects] = useState<Project[]>([
@@ -47,106 +40,6 @@ export default function Portfolio({ isAdmin }: PortfolioProps) {
     const matchType = selectedType === 'Todos' ? true : (p.type === selectedType || (!p.type && selectedType === 'Outros'));
     return matchCity && matchType;
   });
-
-  // Helper to resize image and convert to Base64
-  const processImage = (file: File): Promise<string> => {
-    return new Promise((resolve) => {
-      const reader = new FileReader();
-      reader.onload = (e) => {
-        const img = new Image();
-        img.onload = () => {
-          const canvas = document.createElement('canvas');
-          const MAX_WIDTH = 800;
-          const MAX_HEIGHT = 600;
-          let width = img.width;
-          let height = img.height;
-
-          if (width > height) {
-            if (width > MAX_WIDTH) {
-              height *= MAX_WIDTH / width;
-              width = MAX_WIDTH;
-            }
-          } else {
-            if (height > MAX_HEIGHT) {
-              width *= MAX_HEIGHT / height;
-              height = MAX_HEIGHT;
-            }
-          }
-
-          canvas.width = width;
-          canvas.height = height;
-          const ctx = canvas.getContext('2d');
-          ctx?.drawImage(img, 0, 0, width, height);
-          resolve(canvas.toDataURL('image/jpeg', 0.7)); // Compress to 70% quality
-        };
-        img.src = e.target?.result as string;
-      };
-      reader.readAsDataURL(file);
-    });
-  };
-
-  const handleImageUpload = async (event: React.ChangeEvent<HTMLInputElement>) => {
-    const files = event.target.files;
-    if (files && files.length > 0) {
-      setIsUploading(true);
-      
-      try {
-        // Process all files
-        const promises = Array.from(files).map(async (file) => {
-          const imageUrl = await processImage(file);
-          return {
-            img: imageUrl,
-            title: "Nova Instalação",
-            loc: "Cariri, CE",
-            type: "Residencial"
-          };
-        });
-
-        const processedProjects = await Promise.all(promises);
-        const updatedProjects = [...projects, ...processedProjects];
-        setProjects(updatedProjects);
-        
-        // Auto-save to DB after upload
-        await saveProjectsToDB(updatedProjects);
-        
-        setToast({ show: true, message: `${processedProjects.length} fotos adicionadas e salvas!` });
-      } catch (error) {
-        console.error("Erro ao processar imagens", error);
-        setToast({ show: true, message: "Erro ao processar algumas imagens." });
-      } finally {
-        setIsUploading(false);
-        setTimeout(() => setToast(null), 3000);
-      }
-    }
-  };
-
-  const handleDeleteProject = async (index: number) => {
-    if (window.confirm("Tem certeza que deseja excluir este projeto?")) {
-      const newProjects = projects.filter((_, i) => i !== index);
-      setProjects(newProjects);
-      
-      // Auto-save to DB after delete
-      try {
-        await saveProjectsToDB(newProjects);
-        setToast({ show: true, message: "Projeto removido com sucesso!" });
-      } catch (e) {
-        setToast({ show: true, message: "Erro ao salvar alterações." });
-      }
-      
-      setTimeout(() => setToast(null), 3000);
-    }
-  };
-
-  const handleSaveProjects = async () => {
-    try {
-      await saveProjectsToDB(projects);
-      setToast({ show: true, message: "Galeria salva com sucesso!" });
-    } catch (e) {
-      console.error(e);
-      setToast({ show: true, message: "Erro ao salvar no banco de dados local!" });
-    }
-    setTimeout(() => setToast(null), 3000);
-  };
 
   const handleShareProject = (project: { title: string, loc: string }) => {
     const text = `Confira este projeto da MgS System Solar: ${project.title} em ${project.loc}. Economia e qualidade!`;
@@ -193,22 +86,6 @@ export default function Portfolio({ isAdmin }: PortfolioProps) {
           ))}
         </div>
         
-        {/* Admin Controls */}
-        {isAdmin && (
-          <div className="flex justify-end mb-6 gap-4">
-             <div className="text-xs text-gray-500 flex items-center">
-                <i className="fas fa-info-circle mr-1"></i>
-                Dica: Selecione várias fotos de uma vez
-             </div>
-            <button 
-              onClick={handleSaveProjects}
-              className="bg-green-600 text-white px-6 py-2 rounded-lg font-bold hover:bg-green-700 transition shadow-lg flex items-center gap-2"
-            >
-              <i className="fas fa-save"></i> Salvar Galeria
-            </button>
-          </div>
-        )}
-
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {filteredProjects.length > 0 ? (
             filteredProjects.map((project, i) => (
@@ -245,15 +122,6 @@ export default function Portfolio({ isAdmin }: PortfolioProps) {
                   <i className="fas fa-share-alt"></i>
                 </button>
 
-                {isAdmin && (
-                  <button 
-                    onClick={(e) => { e.stopPropagation(); handleDeleteProject(i); }}
-                    className="absolute top-4 left-4 bg-red-500 text-white w-10 h-10 rounded-full flex items-center justify-center shadow-lg hover:bg-red-600 transition-all duration-300 z-20 opacity-0 group-hover:opacity-100 transform translate-y-[-10px] group-hover:translate-y-0"
-                    title="Excluir Projeto"
-                  >
-                    <i className="fas fa-trash-alt"></i>
-                  </button>
-                )}
               </div>
             ))
           ) : (
@@ -264,37 +132,6 @@ export default function Portfolio({ isAdmin }: PortfolioProps) {
             </div>
           )}
           
-          {/* Upload Card - Only visible to Admin */}
-          {isAdmin && (
-            <div 
-              onClick={() => fileInputRef.current?.click()}
-              className="group relative overflow-hidden rounded-2xl aspect-[4/3] cursor-pointer border-2 border-dashed border-gray-700 hover:border-solar-orange hover:bg-white/5 transition-all duration-300 flex flex-col items-center justify-center gap-4"
-            >
-              <input 
-                type="file" 
-                ref={fileInputRef} 
-                onChange={handleImageUpload} 
-                accept="image/*" 
-                multiple
-                className="hidden" 
-              />
-              <div className="w-16 h-16 rounded-full bg-white/10 group-hover:bg-solar-orange/10 flex items-center justify-center text-gray-500 group-hover:text-solar-orange transition-colors duration-300">
-                {isUploading ? (
-                   <i className="fas fa-spinner fa-spin text-2xl"></i>
-                ) : (
-                   <i className="fas fa-images text-2xl"></i>
-                )}
-              </div>
-              <div className="text-center">
-                <h3 className="text-gray-400 font-bold group-hover:text-solar-orange transition-colors">
-                  {isUploading ? "Processando..." : "Adicionar Fotos em Massa"}
-                </h3>
-                <p className="text-xs text-gray-500 mt-1">
-                  {isUploading ? "Aguarde..." : "Selecione várias imagens"}
-                </p>
-              </div>
-            </div>
-          )}
         </div>
         
         <div className="flex flex-col items-center gap-6 mt-12">
@@ -305,13 +142,6 @@ export default function Portfolio({ isAdmin }: PortfolioProps) {
           </a>
         </div>
 
-        {/* Toast Notification */}
-        {toast && toast.show && (
-          <div className="fixed bottom-8 left-1/2 transform -translate-x-1/2 bg-gray-900 text-white px-6 py-3 rounded-full shadow-2xl z-50 flex items-center gap-3 animate-fade-in-up">
-            <i className="fas fa-check-circle text-green-400"></i>
-            <span className="font-medium">{toast.message}</span>
-          </div>
-        )}
       </div>
     </section>
   );

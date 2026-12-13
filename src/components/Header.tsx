@@ -1,31 +1,15 @@
-import React, { useRef, useState, useEffect } from 'react';
+import React, { useState, useEffect } from 'react';
 import BrandLogo from './BrandLogo';
 
 interface HeaderProps {
-  onAdminLogin: () => void;
   darkMode: boolean;
   toggleDarkMode: () => void;
 }
 
-export default function Header({ onAdminLogin, darkMode, toggleDarkMode }: HeaderProps) {
-  const logoClickCount = useRef(0);
+export default function Header({ darkMode, toggleDarkMode }: HeaderProps) {
   const [activeSection, setActiveSection] = useState('home');
   const [scrollProgress, setScrollProgress] = useState(0);
 
-  const handleLogoClick = () => {
-    logoClickCount.current += 1;
-    if (logoClickCount.current === 3) {
-      const password = prompt("Digite a senha de administrador:");
-      if (password === "mgs2026") {
-        onAdminLogin();
-        alert("Modo Administrador Ativado!");
-      } else {
-        alert("Senha incorreta.");
-      }
-      logoClickCount.current = 0;
-    }
-    setTimeout(() => { logoClickCount.current = 0; }, 2000);
-  };
 
   useEffect(() => {
     const handleScroll = () => {
@@ -87,9 +71,9 @@ export default function Header({ onAdminLogin, darkMode, toggleDarkMode }: Heade
   return (
     <nav className={`fixed top-0 left-0 w-full z-50 backdrop-blur-md border-b transition-colors duration-300 bg-solar-dark/90 border-white/10 text-white`}>
       <div className="container mx-auto px-6 py-4 flex justify-between items-center">
-        <div onClick={handleLogoClick} className="cursor-pointer select-none">
+        <a href="#home" className="select-none" aria-label="MgS System Solar - início">
           <BrandLogo className="h-12" />
-        </div>
+        </a>
         <div className="hidden md:flex space-x-6 lg:space-x-8 font-semibold text-xs lg:text-sm uppercase tracking-wider">
           {navLinks.map((link) => (
             <a 
