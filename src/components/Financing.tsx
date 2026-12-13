@@ -6,14 +6,14 @@ export default function Financing() {
     {
       icon: "fas fa-university",
       title: "Financiamento Bancário",
-      description: "Trabalhamos com as principais linhas de crédito do mercado (Banco do Nordeste, Santander, BV, etc.). Financie até 100% do projeto com taxas reduzidas e carência de até 120 dias.",
-      highlight: "A parcela fica igual ou menor que sua conta de luz!"
+      description: "Consulte as linhas de crédito disponíveis para o seu perfil. Valor financiado, taxa, prazo e carência dependem da instituição e da análise de crédito.",
+      highlight: "Compare parcela, prazo e custo total antes de contratar."
     },
     {
       icon: "fas fa-credit-card",
       title: "Cartão de Crédito",
-      description: "Parcele seu sistema de energia solar no cartão de crédito com facilidade e rapidez na aprovação. Ideal para projetos residenciais de menor porte.",
-      highlight: "Parcelamento em até 24x"
+      description: "Verifique limite, parcelas, juros e condições da operadora antes de fechar.",
+      highlight: "Condições sob consulta"
     },
     {
       icon: "fas fa-handshake",
@@ -24,8 +24,8 @@ export default function Financing() {
     {
       icon: "fas fa-money-bill-wave",
       title: "Pagamento à Vista",
-      description: "Para quem deseja o máximo de retorno sobre o investimento, oferecemos descontos especiais para pagamentos à vista.",
-      highlight: "Melhor ROI e desconto exclusivo"
+      description: "Consulte as condições comerciais vigentes para pagamento à vista.",
+      highlight: "Condição sob consulta"
     }
   ];
 
@@ -38,7 +38,7 @@ export default function Financing() {
             Planos e <span className="text-solar-orange underline decoration-solar-orange/30">Financiamento</span>
           </h2>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-            Ter energia solar é mais fácil do que você imagina. A economia gerada na sua conta de luz paga a parcela do financiamento.
+            Compare investimento, economia estimada e custo do financiamento com as premissas do seu caso.
           </p>
         </div>
 
@@ -76,13 +76,13 @@ export default function Financing() {
               Quer saber qual é a melhor opção para você?
             </h3>
             <p className="text-gray-300 text-lg">
-              Nossos especialistas fazem uma análise gratuita da sua conta de energia e apresentam o plano de pagamento ideal, mostrando o tempo de retorno do seu investimento.
+              Solicite uma análise da sua conta de energia e das opções de pagamento disponíveis para o seu perfil.
             </p>
           </div>
           
           <div className="relative z-10 lg:w-1/3 flex justify-center lg:justify-end w-full">
             <a 
-              href="https://wa.me/message/24V75JFH4PNMB1" 
+              href="https://wa.me/5588988360143?text=Ol%C3%A1%2C%20MgS%20System%20Solar!%20Quero%20entender%20as%20op%C3%A7%C3%B5es%20de%20pagamento%20para%20energia%20solar." 
               target="_blank" 
               rel="noopener noreferrer" 
               className="w-full sm:w-auto bg-solar-orange text-white px-8 py-4 rounded-xl font-bold text-lg hover:scale-105 transition shadow-xl text-center hover:bg-orange-600 flex items-center justify-center gap-2"

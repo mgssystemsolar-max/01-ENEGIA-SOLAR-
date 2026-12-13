@@ -19,7 +19,7 @@ export default function HotmartBanner() {
     },
     {
       title: "Kit de Dimensionamento",
-      description: "Ferramentas e planilhas exclusivas para dimensionar sistemas On-Grid e Off-Grid com precisão e rapidez. Evite erros e prejuízos.",
+      description: "Ferramentas e planilhas para apoiar o dimensionamento de sistemas on-grid e off-grid. Confira o conteúdo antes da compra.",
       link: "https://go.hotmart.com/O104313065T",
       icon: "fas fa-calculator",
       highlight: false
@@ -93,7 +93,7 @@ export default function HotmartBanner() {
         <div className="mt-16 text-center">
           <p className="text-gray-400 mb-4">Ficou com alguma dúvida sobre os treinamentos ou ferramentas?</p>
           <a 
-            href="https://wa.me/message/24V75JFH4PNMB1" 
+            href="https://wa.me/5588988360143?text=Ol%C3%A1%2C%20MgS%20System%20Solar!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20os%20treinamentos." 
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-[#FF6B00] font-bold hover:text-orange-400 transition-colors"

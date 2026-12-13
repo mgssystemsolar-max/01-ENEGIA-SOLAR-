@@ -24,7 +24,7 @@ export default function Blog() {
       category: "Regional",
       date: "15 Fev 2026",
       image: "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&q=80&w=800",
-      excerpt: "Nossa região possui um dos maiores índices de irradiação solar do mundo. Descubra como transformar esse calor em dinheiro no bolso."
+      excerpt: "Entenda como a irradiação do Cariri influencia o dimensionamento e a geração estimada."
     }
   ];
 

@@ -118,7 +118,7 @@ export default function Header({ LOGO_URL, onAdminLogin, darkMode, toggleDarkMod
           >
             <i className={`fas ${darkMode ? 'fa-sun' : 'fa-moon'}`}></i>
           </button>
-          <a href="https://wa.me/message/24V75JFH4PNMB1" target="_blank" rel="noopener noreferrer" className="bg-solar-orange text-white px-6 py-2 rounded-full font-bold hover:shadow-lg transition hidden sm:block">Orçamento</a>
+          <a href="https://wa.me/5588988360143?text=Ol%C3%A1%2C%20MgS%20System%20Solar!%20Quero%20um%20or%C3%A7amento%20de%20energia%20solar." target="_blank" rel="noopener noreferrer" className="bg-solar-orange text-white px-6 py-2 rounded-full font-bold hover:shadow-lg transition hidden sm:block">Orçamento</a>
         </div>
       </div>
       

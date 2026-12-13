@@ -24,7 +24,7 @@ export default function MgsAcademy() {
     {
       title: "Formação Projetista Fotovoltaico",
       subtitle: "Completa",
-      description: "Do iniciante à homologação. O caminho para se tornar um projetista de elite.",
+      description: "Conteúdo sobre projeto e homologação fotovoltaica. Confira a grade completa antes da inscrição.",
       link: "https://go.hotmart.com/K104298527J",
       cta: "INICIAR FORMAÇÃO",
       icon: "fa-drafting-compass",
@@ -50,7 +50,7 @@ export default function MgsAcademy() {
             MgS <span className="text-solar-orange">ACADEMY</span>
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto text-lg">
-            Formação técnica e ferramentas exclusivas para profissionais que buscam excelência no setor solar.
+            Formação técnica e ferramentas para profissionais e interessados no setor solar.
           </p>
         </div>
 
@@ -95,7 +95,7 @@ export default function MgsAcademy() {
 
         <div className="mt-16 text-center">
           <p className="text-gray-300 font-medium italic text-lg max-w-3xl mx-auto border-t border-white/10 pt-8">
-            "Aprenda com quem já transformou o cenário energético do Cariri. <br className="hidden md:block" />
+            "Conteúdo prático para estudar o setor solar com mais clareza. <br className="hidden md:block" />
             <span className="text-solar-orange font-bold">MgS System Solar:</span> Mais que energia, geramos conhecimento."
           </p>
         </div>

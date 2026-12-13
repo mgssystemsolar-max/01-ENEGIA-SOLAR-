@@ -30,13 +30,13 @@ export default function Partners() {
         {/* Header Section */}
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 bg-green-900/30 text-green-400 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider mb-4">
-            <i className="fas fa-check-circle"></i> Instalador Homologado e Certificado no Ceará
+            <i className="fas fa-check-circle"></i> Equipamentos e Suporte Técnico
           </div>
           <h2 className="text-3xl lg:text-4xl font-black text-white mb-4">
-            Nossos Parceiros Tecnológicos e <span className="text-solar-orange">Fornecedores Globais</span>
+            Marcas e <span className="text-solar-orange">Equipamentos</span>
           </h2>
           <p className="text-gray-400 max-w-2xl mx-auto text-lg">
-            Trabalhamos exclusivamente com marcas Tier 1 para garantir a máxima eficiência em **Energia Solar no Cariri** e todo o Nordeste.
+            A escolha dos equipamentos depende do projeto, da disponibilidade e das especificações de cada fabricante. Confira modelo, garantia e compatibilidade na proposta.
           </p>
         </div>
 
@@ -69,13 +69,13 @@ export default function Partners() {
           <div className="grid md:grid-cols-2 gap-12 items-center relative z-10">
             <div>
               <h3 className="text-2xl font-bold text-white mb-4">
-                Hub de Tecnologia Solar do Cariri
+                Formação e Conteúdo Técnico
               </h3>
               <p className="text-gray-300 mb-6 leading-relaxed">
-                A **MgS System Solar** valida tecnologias mundiais para a realidade de Juazeiro do Norte. Através da <span className="font-bold text-solar-orange">MGS Academy</span>, formamos a elite dos projetistas fotovoltaicos do Ceará usando equipamentos destes parceiros globais.
+                A <span className="font-bold text-solar-orange">MgS Academy</span> reúne conteúdos e ferramentas para quem quer estudar projeto, instalação e homologação fotovoltaica.
               </p>
               <p className="text-gray-300 text-sm italic border-l-4 border-solar-orange pl-4">
-                "Nossos alunos são treinados com tecnologia de ponta, consolidando a confiança das maiores fabricantes em cada projeto homologado pela MgS."
+                Confira a grade, o formato e as condições de cada treinamento antes da inscrição.
               </p>
             </div>
             
@@ -85,7 +85,7 @@ export default function Partners() {
               </div>
               <h4 className="font-bold text-white mb-2">Acesse nossa Formação Técnica</h4>
               <p className="text-sm text-gray-400 mb-6 max-w-xs">
-                Aprenda a projetar e homologar com quem domina o sol do Nordeste.
+                Conheça os conteúdos disponíveis e escolha o formato adequado ao seu momento.
               </p>
               <button 
                 onClick={() => window.open('https://go.hotmart.com/K104298527J', '_blank')}

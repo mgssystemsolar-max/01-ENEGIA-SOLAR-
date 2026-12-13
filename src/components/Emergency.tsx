@@ -22,7 +22,7 @@ export default function Emergency() {
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-red-500 to-orange-500">Atendimento de Emergência</span>
             </h2>
             <p className="text-gray-300 text-lg mb-8 leading-relaxed max-w-xl mx-auto lg:mx-0">
-              Não perca dinheiro com sua usina parada. Nossa equipe de elite está pronta para diagnósticos e reparos críticos em todo o Cariri.
+              Atendimento de urgência/emergência 24 horas para inversores e módulos fotovoltaicos em Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres.
             </p>
             
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10">
@@ -54,7 +54,7 @@ export default function Emergency() {
 
             <div className="flex flex-col sm:flex-row gap-4 w-full">
               <a 
-                href="https://wa.me/5588988360143?text=URGÊNCIA:%20Minha%20usina%20parou%20e%20preciso%20de%20técnico%20urgente!" 
+                href="https://wa.me/5588988360143?text=Ol%C3%A1%2C%20MgS%20System%20Solar!%20Preciso%20de%20atendimento%20de%20urg%C3%AAncia.%20Meu%20inversor%2Fsistema%20apresenta%20o%20seguinte%20problema%3A%20" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="flex-1 inline-flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#128C7E] text-white px-6 py-4 rounded-xl font-bold text-lg shadow-lg shadow-green-900/20 hover:shadow-green-900/40 transition-all transform hover:-translate-y-1 group"
@@ -67,7 +67,7 @@ export default function Emergency() {
               </a>
 
               <a 
-                href="https://wa.me/5588981098610?text=URGÊNCIA:%20Minha%20usina%20parou%20e%20preciso%20de%20técnico%20urgente!" 
+                href="https://wa.me/5588981098610?text=Ol%C3%A1%2C%20MgS%20System%20Solar!%20Preciso%20de%20atendimento%20de%20urg%C3%AAncia.%20Meu%20inversor%2Fsistema%20apresenta%20o%20seguinte%20problema%3A%20" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="flex-1 inline-flex items-center justify-center gap-3 bg-[#25D366] hover:bg-[#128C7E] text-white px-6 py-4 rounded-xl font-bold text-lg shadow-lg shadow-green-900/20 hover:shadow-green-900/40 transition-all transform hover:-translate-y-1 group"
@@ -80,7 +80,7 @@ export default function Emergency() {
               </a>
             </div>
             <p className="text-xs text-gray-500 mt-4 font-medium">
-              *Disponibilidade sujeita a rota técnica. Taxa de urgência aplicável.
+              Atendimento comercial: segunda a sexta, das 8h às 18h. Urgência/emergência: 24 horas. Em caso de incêndio, acione primeiro o Corpo de Bombeiros pelo 193. Disponibilidade e taxa de urgência conforme rota e diagnóstico.
             </p>
           </div>
 
@@ -99,7 +99,7 @@ export default function Emergency() {
                     <span className="bg-red-600 text-white text-xs font-bold px-2 py-1 rounded uppercase">SOS Solar</span>
                   </div>
                   <p className="font-bold text-xl mb-1">Suporte Técnico Especializado</p>
-                  <p className="text-sm text-gray-300">Equipe equipada para alta complexidade.</p>
+                  <p className="text-sm text-gray-300">Diagnóstico e reparo conforme o tipo de falha.</p>
                 </div>
               </div>
             </div>

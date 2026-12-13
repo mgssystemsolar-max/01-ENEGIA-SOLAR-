@@ -62,7 +62,7 @@ export default function SolarKnowledge() {
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-gray-200">
                 <i className="fas fa-check-circle text-green-500 mt-1" aria-hidden="true"></i>
-                <span><strong>Energia 100% Limpa:</strong> Não emite poluentes ou gases de efeito estufa.</span>
+                <span><strong>Baixa emissão na geração:</strong> durante a operação, o sistema não queima combustível.</span>
               </li>
               <li className="flex items-start gap-3 text-gray-200">
                 <i className="fas fa-check-circle text-green-500 mt-1" aria-hidden="true"></i>
@@ -81,10 +81,10 @@ export default function SolarKnowledge() {
               Valorização do Imóvel
             </h3>
             <p className="text-gray-200 mb-6 leading-relaxed">
-              Além da economia mensal imediata, instalar energia solar valoriza seu imóvel em até <strong>10% a 30%</strong>. Compradores buscam casas com custos fixos menores e sustentabilidade.
+              Além da possível redução da conta, um sistema bem dimensionado e documentado pode ser um diferencial do imóvel. O impacto no valor depende do mercado e das características da propriedade.
             </p>
             <a href="#calculadora" className="inline-flex items-center gap-2 text-solar-orange font-bold hover:gap-3 transition-all">
-              Quero valorizar meu imóvel <i className="fas fa-arrow-right" aria-hidden="true"></i>
+              Quero uma análise <i className="fas fa-arrow-right" aria-hidden="true"></i>
             </a>
           </div>
         </div>

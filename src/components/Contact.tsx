@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { whatsappLink } from '../config/contact';
 
 export default function Contact() {
   const [formData, setFormData] = useState({
@@ -7,8 +8,11 @@ export default function Contact() {
     email: '',
     city: '',
     concessionaria: '',
+    propertyType: '',
+    message: '',
     billValue: ''
   });
+  const [submitted, setSubmitted] = useState(false);
   const [formErrors, setFormErrors] = useState({
     name: '',
     whatsapp: '',
@@ -28,7 +32,7 @@ export default function Contact() {
       if (cleanPhone.length < 10) return 'Número inválido (mínimo 10 dígitos)';
     }
     if (name === 'email') {
-      if (!value.trim()) return 'E-mail é obrigatório';
+      if (!value.trim()) return '';
       const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
       if (!emailRegex.test(value)) return 'Formato de e-mail inválido';
     }
@@ -41,7 +45,7 @@ export default function Contact() {
     return '';
   };
 
-  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement>) => {
+  const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
     
@@ -51,7 +55,7 @@ export default function Contact() {
     }
   };
 
-  const handleBlur = (e: React.FocusEvent<HTMLInputElement | HTMLSelectElement>) => {
+  const handleBlur = (e: React.FocusEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
     const error = validateField(name, value);
     setFormErrors(prev => ({ ...prev, [name]: error }));
@@ -73,9 +77,19 @@ export default function Contact() {
   const handleFormSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     if (validateForm()) {
-      const message = `Olá, meu nome é ${formData.name}. Meu e-mail é ${formData.email}. Sou de ${formData.city}. Minha conta de luz é R$ ${formData.billValue} (${formData.concessionaria}). Gostaria de um orçamento.`;
-      const encodedMessage = encodeURIComponent(message);
-      window.open(`https://wa.me/message/24V75JFH4PNMB1?text=${encodedMessage}`, "_blank");
+      const message = [
+        'Olá, MgS System Solar! Quero um orçamento de energia solar.',
+        `Nome: ${formData.name}`,
+        `WhatsApp: ${formData.whatsapp}`,
+        formData.email ? `E-mail: ${formData.email}` : '',
+        `Cidade/UF: ${formData.city}`,
+        formData.propertyType ? `Tipo de imóvel: ${formData.propertyType}` : '',
+        `Valor médio da conta: R$ ${formData.billValue}`,
+        formData.concessionaria ? `Concessionária: ${formData.concessionaria}` : '',
+        formData.message ? `Mensagem: ${formData.message}` : '',
+      ].filter(Boolean).join('\n');
+      setSubmitted(true);
+      window.open(whatsappLink(message), "_blank", "noopener,noreferrer");
     }
   };
 
@@ -111,7 +125,7 @@ export default function Contact() {
                   value={formData.whatsapp}
                   onChange={handleInputChange}
                   onBlur={handleBlur}
-                  placeholder="(88) 99999-9999" 
+                  placeholder="(88) 9XXXX-XXXX" 
                   className={`w-full bg-solar-dark border ${formErrors.whatsapp ? 'border-red-500' : 'border-gray-700'} rounded-xl px-4 py-3 focus:outline-none focus:border-solar-orange focus:ring-1 focus:ring-solar-orange transition text-white`} 
                 />
                 {formErrors.whatsapp && <p className="text-red-500 text-xs ml-1">{formErrors.whatsapp}</p>}
@@ -119,7 +133,7 @@ export default function Contact() {
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div className="space-y-2">
-                <label className="text-sm font-bold text-gray-300 ml-1">E-mail <span className="text-red-500">*</span></label>
+                <label className="text-sm font-bold text-gray-300 ml-1">E-mail (opcional)</label>
                 <input 
                   type="email" 
                   name="email"
@@ -158,6 +172,22 @@ export default function Contact() {
                 </select>
               </div>
             </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="space-y-2">
+                <label className="text-sm font-bold text-gray-300 ml-1">Tipo de imóvel</label>
+                <select name="propertyType" value={formData.propertyType} onChange={handleInputChange} className="w-full bg-solar-dark border border-gray-700 rounded-xl px-4 py-3 focus:outline-none focus:border-solar-orange focus:ring-1 focus:ring-solar-orange transition text-gray-300">
+                  <option value="">Selecione...</option>
+                  <option value="Residencial">Residencial</option>
+                  <option value="Comercial">Comercial</option>
+                  <option value="Rural">Rural</option>
+                  <option value="Industrial">Industrial</option>
+                </select>
+              </div>
+              <div className="space-y-2">
+                <label className="text-sm font-bold text-gray-300 ml-1">Mensagem (opcional)</label>
+                <textarea name="message" value={formData.message} onChange={handleInputChange} placeholder="Ex.: consumo médio, tipo de telhado ou dúvida" rows={3} className="w-full bg-solar-dark border border-gray-700 rounded-xl px-4 py-3 focus:outline-none focus:border-solar-orange focus:ring-1 focus:ring-solar-orange transition text-white" />
+              </div>
+            </div>
             <div className="space-y-2">
               <label className="text-sm font-bold text-gray-300 ml-1">Valor Médio da Conta de Luz (R$) <span className="text-red-500">*</span></label>
               <input 
@@ -171,11 +201,16 @@ export default function Contact() {
               />
               {formErrors.billValue && <p className="text-red-500 text-xs ml-1">{formErrors.billValue}</p>}
             </div>
-            <button className="w-full bg-solar-orange text-white font-bold text-lg py-4 rounded-xl hover:bg-orange-600 transition shadow-lg hover:shadow-xl transform hover:-translate-y-1">
-              Enviar Solicitação
+            <button type="submit" className="w-full bg-solar-orange text-white font-bold text-lg py-4 rounded-xl hover:bg-orange-600 transition shadow-lg hover:shadow-xl transform hover:-translate-y-1">
+              Enviar pelo WhatsApp
             </button>
+            {submitted && (
+              <p className="text-center text-sm text-green-400" role="status">
+                Abrimos o WhatsApp com sua solicitação preenchida. Confira os dados e toque em enviar para concluir.
+              </p>
+            )}
             <p className="text-center text-xs text-gray-400 mt-4">
-              <i className="fas fa-lock mr-1"></i> Seus dados estão seguros. Entraremos em contato em até 24h.
+              <i className="fas fa-lock mr-1"></i> Seus dados serão usados somente para responder ao pedido de orçamento. Atendimento comercial: segunda a sexta, das 8h às 18h. Emergência 24h: (88) 98836-0143.
             </p>
           </form>
         </div>

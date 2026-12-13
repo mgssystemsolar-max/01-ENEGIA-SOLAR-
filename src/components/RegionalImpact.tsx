@@ -2,14 +2,11 @@ import React from 'react';
 
 export default function RegionalImpact() {
   const cities = [
-    "Piquet Carneiro",
-    "Santana do Cariri",
-    "Barbalha",
-    "Icó",
     "Juazeiro do Norte",
-    "Jaguaretama",
-    "Iguatu",
-    "Várzea Alegre"
+    "Crato",
+    "Barbalha",
+    "Missão Velha",
+    "Milagres"
   ];
 
   return (
@@ -22,7 +19,7 @@ export default function RegionalImpact() {
               Nosso Impacto nas Cidades da <span className="text-solar-orange underline decoration-solar-orange/30">Região do Cariri</span>
             </h2>
             <p className="text-gray-300 text-lg mb-8 leading-relaxed">
-              Seguindo todas as normas, nossos projetos abrangem residencial, comercial e rural. Além disso, são realizados para multiplicar a eficiência e diminuir os gastos.
+              Atendemos projetos residenciais, comerciais, rurais e industriais na área confirmada abaixo. Outras localidades somente sob consulta.
             </p>
             
             <div className="bg-solar-dark p-6 rounded-2xl shadow-lg border-l-4 border-solar-orange mb-8">
@@ -31,9 +28,9 @@ export default function RegionalImpact() {
                   <i className="fas fa-certificate text-2xl"></i>
                 </div>
                 <div>
-                  <h3 className="font-bold text-lg text-white mb-1">Qualidade Comprovada</h3>
+                  <h3 className="font-bold text-lg text-white mb-1">Atendimento Regional</h3>
                   <p className="text-gray-400 font-medium">
-                    A primeira empresa do Cariri com selo de qualidade <span className="text-solar-orange font-bold">CERTIFICAÇÃO ABSOLAR</span>.
+                    Projeto, instalação, homologação, manutenção e suporte técnico com foco nas condições do Cariri.
                   </p>
                 </div>
               </div>
@@ -59,7 +56,7 @@ export default function RegionalImpact() {
               
               <div className="mt-8 text-center">
                 <p className="text-sm text-gray-500 italic">
-                  E expandindo para mais localidades...
+                  Outras localidades: consulte disponibilidade.
                 </p>
               </div>
             </div>

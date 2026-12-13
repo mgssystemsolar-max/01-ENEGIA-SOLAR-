@@ -17,12 +17,12 @@ export default function Expertise() {
             {
               icon: "fa-search-dollar",
               title: "Curadoria Técnica",
-              desc: "Selecionamos os melhores equipamentos (painéis e inversores) do mercado global, garantindo durabilidade e máxima geração para o seu perfil de consumo."
+              desc: "Selecionamos equipamentos conforme consumo, telhado, orçamento, disponibilidade e garantias de cada fabricante."
             },
             {
               icon: "fa-tools",
               title: "Instalação Certificada",
-              desc: "Nossa equipe própria segue rigorosamente as normas NR10 e NR35. Instalação limpa, segura e esteticamente planejada para valorizar seu imóvel."
+              desc: "Instalação planejada com atenção à segurança, à fixação, ao cabeamento e ao acabamento."
             },
             {
               icon: "fa-file-signature",
@@ -32,7 +32,7 @@ export default function Expertise() {
             {
               icon: "fa-headset",
               title: "Monitoramento e Pós-Venda",
-              desc: "Acompanhamos a performance do seu sistema remotamente e oferecemos suporte contínuo para garantir que sua economia seja real e constante."
+              desc: "Acompanhamos a geração quando há monitoramento disponível e orientamos sobre manutenção e suporte."
             }
           ].map((item, index) => (
             <div key={index} className="bg-white/5 p-8 rounded-3xl border border-white/10 hover:bg-white/10 hover:shadow-xl transition group duration-300">
