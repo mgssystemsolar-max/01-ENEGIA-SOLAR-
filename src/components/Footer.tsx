@@ -1,17 +1,14 @@
 import React, { useState } from 'react';
+import BrandLogo from './BrandLogo';
 
-interface FooterProps {
-  LOGO_URL: string;
-}
-
-export default function Footer({ LOGO_URL }: FooterProps) {
+export default function Footer() {
   const [showJesus, setShowJesus] = useState(false);
 
   return (
     <footer className="bg-solar-dark text-white pt-20 pb-10 transition-colors duration-300 relative">
       <div className="container mx-auto px-6 text-center md:text-left grid grid-cols-1 md:grid-cols-3 gap-12">
         <div>
-          <img src={LOGO_URL} alt="MgS System Solar" className="h-16 mb-6 mx-auto md:mx-0 object-contain bg-white/10 rounded-lg p-2 shadow-sm" />
+          <div className="mb-6 flex justify-center md:justify-start"><BrandLogo className="h-16" /></div>
           <p className="text-gray-400 text-sm">Projeto, instalação, homologação, manutenção e emergência em energia solar em Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres.</p>
         </div>
         <div>

@@ -1,4 +1,4 @@
-import React, { useState, useEffect, Suspense, lazy } from 'react';
+import React, { Suspense, lazy } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import BackToTop from './components/BackToTop';
@@ -19,7 +19,6 @@ const Financing = lazy(() => import('./components/Financing'));
 const EquipmentCenter = lazy(() => import('./components/EquipmentCenter'));
 const Catalog = lazy(() => import('./components/Catalog'));
 const FAQ = lazy(() => import('./components/FAQ'));
-const AiImageGenerator = lazy(() => import('./components/AiImageGenerator'));
 const PostSales = lazy(() => import('./components/PostSales'));
 const Emergency = lazy(() => import('./components/Emergency'));
 const Contact = lazy(() => import('./components/Contact'));
@@ -27,10 +26,8 @@ const Footer = lazy(() => import('./components/Footer'));
 const ProjectStatus = lazy(() => import('./components/ProjectStatus'));
 
 export default function App() {
-  const [isAdmin, setIsAdmin] = useState(false);
   // Force dark mode to always be true
   const darkMode = true;
-  const LOGO_URL = "https://drive.google.com/thumbnail?id=1zkjzrgzcFksMAzqMLPc8ii7CK1-qtmnt&sz=w1000";
 
   const toggleDarkMode = () => {
     // No-op or alert that only dark mode is available
@@ -43,8 +40,6 @@ export default function App() {
       style={{ backgroundColor: '#0a192f', color: '#ffffff' }}
     >
       <Header 
-        LOGO_URL={LOGO_URL} 
-        onAdminLogin={() => setIsAdmin(true)} 
         darkMode={true} 
         toggleDarkMode={toggleDarkMode} 
       />
@@ -56,7 +51,7 @@ export default function App() {
         <Expertise />
         <Certifications />
         <RegionalImpact />
-        <Portfolio isAdmin={isAdmin} />
+        <Portfolio />
         <Testimonials />
         <AboutUs />
         <ProjectStatus />
@@ -71,8 +66,7 @@ export default function App() {
         <MgsAcademy />
         <EquipmentCenter />
         <Catalog />
-        {isAdmin && <AiImageGenerator />}
-        <Footer LOGO_URL={LOGO_URL} />
+        <Footer />
       </Suspense>
 
       <BackToTop />
