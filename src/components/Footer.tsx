@@ -12,7 +12,7 @@ export default function Footer({ LOGO_URL }: FooterProps) {
       <div className="container mx-auto px-6 text-center md:text-left grid grid-cols-1 md:grid-cols-3 gap-12">
         <div>
           <img src={LOGO_URL} alt="MgS System Solar" className="h-16 mb-6 mx-auto md:mx-0 object-contain bg-white/10 rounded-lg p-2 shadow-sm" />
-          <p className="text-gray-400 text-sm">Especialistas em energia limpa e redução de custos. Atendemos residências e empresas com excelência.</p>
+          <p className="text-gray-400 text-sm">Projeto, instalação, homologação, manutenção e emergência em energia solar em Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres.</p>
         </div>
         <div>
           <h4 className="font-bold text-lg mb-6 border-l-4 border-solar-orange pl-4 uppercase text-white">Redes Sociais</h4>
@@ -23,10 +23,10 @@ export default function Footer({ LOGO_URL }: FooterProps) {
             <a href="https://www.facebook.com/profile.php?id=61577300515359&locale=pt_BR" target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition flex items-center gap-3">
               <i className="fab fa-facebook text-2xl text-solar-orange w-6 text-center"></i> Facebook
             </a>
-            <a href="https://www.youtube.com/channel/UCQGzIxvn_I1uqved_psc9oQ" target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition flex items-center gap-3">
+            <a href="https://www.youtube.com/@mgssystemsolar" target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition flex items-center gap-3">
               <i className="fab fa-youtube text-2xl text-solar-orange w-6 text-center"></i> YouTube
             </a>
-            <a href="https://wa.me/message/24V75JFH4PNMB1" target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition flex items-center gap-3">
+            <a href="https://wa.me/5588988360143?text=Ol%C3%A1%2C%20MgS%20System%20Solar!%20Quero%20um%20or%C3%A7amento%20de%20energia%20solar." target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition flex items-center gap-3">
               <i className="fab fa-whatsapp text-2xl text-solar-orange w-6 text-center"></i> WhatsApp
             </a>
           </div>
@@ -41,18 +41,36 @@ export default function Footer({ LOGO_URL }: FooterProps) {
               </a>
             </p>
             <p>
-              <a 
-                href="https://www.google.com/maps/search/?api=1&query=R.+DR.+MOZART+CARDOSO+DE+ALENCAR+95+BAIRRO+NOVO+JUAZEIRO" 
-                target="_blank" 
+              <a href="tel:+5588988360143" className="hover:text-solar-orange transition flex items-center justify-center md:justify-start gap-2">
+                <i className="fab fa-whatsapp text-solar-orange"></i> (88) 98836-0143
+              </a>
+            </p>
+            <p>
+              <a href="tel:+5588981098610" className="hover:text-solar-orange transition flex items-center justify-center md:justify-start gap-2">
+                <i className="fab fa-whatsapp text-solar-orange"></i> (88) 98109-8610
+              </a>
+            </p>
+            <p>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Rua+Mozart+Cardoso+de+Alencar%2C+Novo+Juazeiro%2C+Juazeiro+do+Norte+-+CE%2C+63030-612"
+                target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-solar-orange transition flex items-start justify-center md:justify-start gap-2"
               >
                 <i className="fas fa-map-marker-alt text-solar-orange mt-1"></i>
                 <span>
-                  R. Dr. Mozart Cardoso de Alencar, 95<br/>
-                  Bairro Novo Juazeiro<br/>
-                  Juazeiro do Norte - CE
+                  Rua Mozart Cardoso de Alencar, Novo Juazeiro<br/>
+                  Juazeiro do Norte - CE, 63030-612
                 </span>
+              </a>
+            </p>
+            <p>
+              <i className="fas fa-clock text-solar-orange"></i> Comercial: segunda a sexta, das 8h às 18h.<br/>
+              Urgência/emergência 24h em inversores e módulos fotovoltaicos. Em caso de incêndio, acione primeiro o Corpo de Bombeiros pelo 193.
+            </p>
+            <p>
+              <a href="https://search.google.com/local/writereview?placeid=ChIJC4klaMB5oQcRZhyRQttJqek" target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition">
+                Avaliar a MgS no Google
               </a>
             </p>
           </div>

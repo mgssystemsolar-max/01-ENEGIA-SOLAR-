@@ -28,11 +28,11 @@ export default function AboutUs() {
               <div className="flex flex-wrap justify-center gap-2 mt-3">
                 <span className="text-white text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2 bg-white/10 px-3 py-1 rounded-full">
                   <i className="fas fa-id-card text-solar-orange"></i>
-                  Registro CFT
+                  Formação Técnica
                 </span>
                 <span className="text-white text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2 bg-white/10 px-3 py-1 rounded-full">
                   <i className="fas fa-hard-hat text-solar-orange"></i>
-                  NR10 & NR35
+                  Segurança Elétrica
                 </span>
               </div>
             </div>
@@ -56,7 +56,7 @@ export default function AboutUs() {
             </p>
             
             <p className="text-gray-300 text-lg mb-8 leading-relaxed">
-              Somos especialistas em projetos fotovoltaicos de alta performance. Não vendemos apenas placas solares; entregamos <strong>liberdade energética</strong> e valorização patrimonial, com o selo de qualidade de quem realmente entende do clima e das necessidades da nossa região.
+              Atuamos com projeto, instalação, homologação, manutenção e suporte técnico, considerando o consumo, o telhado e as condições de cada cliente no Cariri.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-10">
@@ -99,7 +99,7 @@ export default function AboutUs() {
               </div>
               <div>
                 <p className="font-bold text-white text-sm uppercase tracking-wide group-hover:text-solar-orange transition-colors">Técnico Certificado</p>
-                <p className="text-xs text-gray-400">Especialista em soluções Intelbras</p>
+                <p className="text-xs text-gray-400">Soluções fotovoltaicas</p>
               </div>
             </div>
 

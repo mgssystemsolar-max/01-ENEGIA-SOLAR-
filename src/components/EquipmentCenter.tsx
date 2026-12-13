@@ -27,7 +27,7 @@ export default function EquipmentCenter() {
     {
       title: "Sistemas Off-Grid",
       subtitle: "Inversores e Baterias",
-      description: "Independência energética total! Inversores e baterias de alta performance para você gerar e armazenar sua própria energia. Diga adeus aos apagões com máxima eficiência.",
+      description: "Inversores e baterias para sistemas híbridos e off-grid, dimensionados conforme a carga e a autonomia desejada.",
       icon: "fas fa-car-battery",
       link: "https://www.amazon.com.br/shop/marciogoncalvesda176/list/39BLN8QUJFRUX",
       buttonText: "Ver Lista na Amazon",
@@ -47,9 +47,9 @@ export default function EquipmentCenter() {
     {
       title: "Catálogo Direto",
       subtitle: "Compre pelo WhatsApp",
-      description: "Fale diretamente com nossa equipe, tire dúvidas técnicas e acesse nosso catálogo exclusivo de serviços e produtos locais.",
+      description: "Fale diretamente com nossa equipe, tire dúvidas técnicas e pergunte sobre serviços e produtos disponíveis localmente.",
       icon: "fab fa-whatsapp",
-      link: "https://wa.me/message/24V75JFH4PNMB1", // Substitua pelo link direto do catálogo se preferir
+      link: "https://wa.me/5588988360143?text=Ol%C3%A1%2C%20MgS%20System%20Solar!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20equipamentos%20e%20servi%C3%A7os.",
       buttonText: "Acessar Catálogo",
       highlight: false,
       color: "from-green-500 to-emerald-500"
@@ -68,7 +68,7 @@ export default function EquipmentCenter() {
             Central de <span className="text-solar-orange underline decoration-solar-orange/30">Equipamentos</span>
           </h2>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-            Compre com segurança. Selecionamos os melhores inversores, baterias e acessórios do mercado com garantia de qualidade MgS System Solar.
+            Confira inversores, baterias e acessórios recomendados. Verifique especificações, compatibilidade e garantia de cada produto antes da compra.
           </p>
         </div>
 

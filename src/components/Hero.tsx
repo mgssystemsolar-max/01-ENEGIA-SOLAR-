@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react';
 import { motion, useScroll, useTransform } from 'motion/react';
-import MysteryButton from './MysteryButton';
+import { whatsappLink } from '../config/contact';
 
 export default function Hero() {
   const ref = useRef(null);
@@ -48,8 +48,7 @@ export default function Hero() {
     
     setTimeout(() => {
       const text = `Olá! Meu nome é ${name}, sou de ${city}. Minha conta de energia é R$ ${bill} e vi no simulador que preciso de um sistema de ${result.systemSize}kWp (${result.panels} placas). Gostaria de um orçamento detalhado. Meu telefone é ${phone}.`;
-      const encodedText = encodeURIComponent(text);
-      window.open(`https://wa.me/message/24V75JFH4PNMB1?text=${encodedText}`, '_blank');
+      window.open(whatsappLink(text), '_blank');
       setIsRedirecting(false);
     }, 1500);
   };
@@ -76,11 +75,19 @@ export default function Hero() {
             Transforme Sol em <br /><span className="text-solar-orange underline decoration-solar-orange/30">Liberdade Financeira</span>
           </motion.h1>
           <p className="text-gray-400 text-lg mb-10 max-w-xl mx-auto lg:mx-0">
-            A MgS System Solar é líder em Juazeiro do Norte e região. Instalação segura com equipe certificada NR10/NR35 e garantia de 25 anos.
+            Projeto, instalação, homologação e suporte técnico em Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres. Solicite uma análise da sua conta de energia.
           </p>
-          <div className="flex justify-center lg:justify-start">
-            <MysteryButton text="Curioso? Acesse e verá o Mestre Jesus" />
+          <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+            <a href="#contato" className="bg-solar-orange text-white px-8 py-4 rounded-full font-bold hover:bg-orange-600 transition shadow-lg text-center">
+              Pedir orçamento
+            </a>
+            <a href="#emergencia" className="border border-red-500/60 text-red-300 px-8 py-4 rounded-full font-bold hover:bg-red-500/10 transition text-center">
+              Emergência 24h
+            </a>
           </div>
+          <p className="text-gray-400 text-sm mt-6">
+            Atendimento comercial: segunda a sexta, das 8h às 18h. Urgência/emergência em inversores e módulos fotovoltaicos: 24 horas pelo WhatsApp (88) 98836-0143.
+          </p>
         </motion.div>
         
         <div className="lg:w-1/2 w-full max-w-lg mx-auto lg:mx-0" id="calculadora">
@@ -153,6 +160,7 @@ export default function Hero() {
                   >
                     <i className="fas fa-calculator"></i> Simular Economia
                   </button>
+                  <p className="text-xs text-gray-400 text-center">Ao enviar, seus dados serão usados somente para responder ao pedido de orçamento.</p>
                 </form>
               </>
             ) : (
@@ -179,10 +187,11 @@ export default function Hero() {
                 </div>
 
                 <div className="bg-gradient-to-br from-solar-orange/20 to-transparent p-6 rounded-xl border border-solar-orange/30 mb-6 text-center">
-                  <p className="text-sm text-gray-300 mb-1">Economia estimada em 25 anos</p>
+                  <p className="text-sm text-gray-300 mb-1">Conta atual acumulada em 25 anos (referência)</p>
                   <p className="text-3xl font-black text-solar-orange">
                     R$ {result.savings.toLocaleString('pt-BR', { minimumFractionDigits: 2 })}
                   </p>
+                  <p className="text-xs text-gray-400 mt-3">Estimativa preliminar, sem considerar consumo mínimo, encargos, tarifa, sombreamento ou condições do telhado. O orçamento final depende da análise da fatura e do local.</p>
                 </div>
 
                 <div className="flex gap-4">

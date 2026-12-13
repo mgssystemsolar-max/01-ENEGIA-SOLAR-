@@ -7,7 +7,7 @@ export default function FAQ() {
   const faqs = [
     {
       question: "Qual a diferença entre On-Grid e Off-Grid?",
-      answer: "O sistema On-Grid é conectado à rede elétrica, permitindo trocar energia com a concessionária (créditos) e gerando economia de até 95%. Já o Off-Grid usa baterias e é isolado, ideal para locais remotos onde a rede elétrica não chega."
+      answer: "O sistema On-Grid é conectado à rede elétrica, permitindo compensar energia com a concessionária por meio de créditos, conforme as regras vigentes. A economia depende do consumo, da tarifa, do custo de disponibilidade e dos encargos não compensáveis. Já o Off-Grid usa baterias e é isolado, ideal para locais remotos onde a rede elétrica não chega."
     },
     {
       question: "O sistema funciona em dias de chuva?",
@@ -15,7 +15,7 @@ export default function FAQ() {
     },
     {
       question: "Qual a garantia dos equipamentos?",
-      answer: "Trabalhamos com os melhores fabricantes do mercado. As placas possuem garantia de performance de até 25 anos."
+      answer: "As garantias variam por equipamento e fabricante. Antes de fechar, confira separadamente a garantia de performance e de produto dos módulos, do inversor, da estrutura e da instalação."
     },
     {
       question: "Com que frequência o sistema precisa de manutenção?",
@@ -23,11 +23,11 @@ export default function FAQ() {
     },
     {
       question: "Em quanto tempo tenho o retorno do investimento?",
-      answer: "O retorno (payback) médio é de 2 a 4 anos. Como o sistema dura 25 anos ou mais, você terá mais de 20 anos de lucro puro."
+      answer: "O retorno depende do investimento, do consumo, da tarifa, da geração real e das regras de compensação. A proposta deve mostrar essas premissas para o seu caso, sem prometer um prazo único para todos os clientes."
     },
     {
       question: "Quanto posso economizar em 5 ou 10 anos?",
-      answer: `A economia é cumulativa. Em 5 anos, você terá economizado aproximadamente ${(500 * 0.9 * 12 * 5).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })}. Em 10 anos, esse valor salta para ${(500 * 0.9 * 12 * 10).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })}!`
+      answer: "Depende da conta atual, do consumo compensável, da tarifa, do custo de disponibilidade, dos encargos e da geração do sistema. Por isso, a estimativa deve ser calculada a partir da sua fatura, e não de um valor genérico." 
     },
     {
       question: "O que acontece se eu gerar mais energia do que consumo?",
@@ -35,7 +35,7 @@ export default function FAQ() {
     },
     {
       question: "Como funciona a instalação e quanto tempo demora?",
-      answer: "É rápida e sem grandes obras. Em média, uma instalação residencial leva de 2 a 3 dias. Nossa equipe cuida de tudo: fixação dos painéis, conexão ao inversor e homologação junto à concessionária."
+      answer: "O prazo depende do porte do sistema, do telhado, dos equipamentos e das etapas da concessionária. A proposta deve informar o cronograma estimado e as responsabilidades de instalação e homologação."
     }
   ];
 

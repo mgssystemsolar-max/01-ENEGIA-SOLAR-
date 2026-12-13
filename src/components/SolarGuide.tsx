@@ -5,22 +5,22 @@ export default function SolarGuide() {
     {
       icon: "fa-user-shield",
       title: "Instalador Seguro",
-      text: "Não caia em ciladas. A MgS garante técnicos com registro no CFT e certificações NR10 e NR35. Segurança elétrica é coisa séria."
+      text: "Peça identificação da equipe, escopo do serviço e procedimentos de segurança antes da instalação. Segurança elétrica é coisa séria."
     },
     {
       icon: "fa-solar-panel",
-      title: "Placas Tier 1",
-      text: "Trabalhamos apenas com painéis de classificação Tier 1 (Bloomberg). Eficiência real e durabilidade comprovada para o sol do Cariri."
+      title: "Módulos Fotovoltaicos",
+      text: "Compare potência, eficiência, garantias e ficha técnica dos módulos cotados para o seu projeto."
     },
     {
       icon: "fa-microchip",
-      title: "Inversores Globais",
-      text: "O cérebro do seu sistema. Utilizamos marcas líderes mundiais como WEG, Growatt e Fronius para garantir estabilidade na geração."
+      title: "Inversores",
+      text: "O inversor deve ser compatível com os módulos, a rede e o monitoramento desejado. Confira modelo e garantia na proposta."
     },
     {
       icon: "fa-broom",
       title: "Manutenção Nordeste",
-      text: "O segredo da longevidade no nosso clima. Oferecemos planos de limpeza e monitoramento para seu sistema durar 25 anos ou mais."
+      text: "Limpeza, inspeção e monitoramento ajudam a identificar sujeira, falhas e perda de geração ao longo do tempo."
     }
   ];
 

@@ -6,7 +6,6 @@ import BackToTop from './components/BackToTop';
 // Lazy load below-the-fold components for better initial load performance
 const Partners = lazy(() => import('./components/Partners'));
 const AboutUs = lazy(() => import('./components/AboutUs'));
-const Calculator = lazy(() => import('./components/Calculator'));
 const Certifications = lazy(() => import('./components/Certifications'));
 const RegionalImpact = lazy(() => import('./components/RegionalImpact'));
 const SolarGuide = lazy(() => import('./components/SolarGuide'));
@@ -19,7 +18,6 @@ const MgsAcademy = lazy(() => import('./components/MgsAcademy'));
 const Financing = lazy(() => import('./components/Financing'));
 const EquipmentCenter = lazy(() => import('./components/EquipmentCenter'));
 const Catalog = lazy(() => import('./components/Catalog'));
-const HotmartBanner = lazy(() => import('./components/HotmartBanner'));
 const FAQ = lazy(() => import('./components/FAQ'));
 const AiImageGenerator = lazy(() => import('./components/AiImageGenerator'));
 const PostSales = lazy(() => import('./components/PostSales'));
@@ -55,26 +53,25 @@ export default function App() {
 
       <Suspense fallback={<div className="py-20 text-center text-gray-400">Carregando...</div>}>
         <SolarGuide />
-        <Partners />
-        <AboutUs />
-        <ProjectStatus />
-        <Testimonials />
-        <Portfolio isAdmin={isAdmin} />
         <Expertise />
         <Certifications />
         <RegionalImpact />
+        <Portfolio isAdmin={isAdmin} />
+        <Testimonials />
+        <AboutUs />
+        <ProjectStatus />
+        <Partners />
         <Blog />
         <SolarKnowledge />
-        <MgsAcademy />
         <Financing />
-        <EquipmentCenter />
-        <Catalog />
-        <HotmartBanner />
-        {isAdmin && <AiImageGenerator />}
         <FAQ />
         <PostSales />
         <Emergency />
         <Contact />
+        <MgsAcademy />
+        <EquipmentCenter />
+        <Catalog />
+        {isAdmin && <AiImageGenerator />}
         <Footer LOGO_URL={LOGO_URL} />
       </Suspense>
 
