@@ -30,7 +30,6 @@ export default function App() {
   const [isAdmin, setIsAdmin] = useState(false);
   // Force dark mode to always be true
   const darkMode = true;
-  const LOGO_URL = "https://drive.google.com/thumbnail?id=1zkjzrgzcFksMAzqMLPc8ii7CK1-qtmnt&sz=w1000";
 
   const toggleDarkMode = () => {
     // No-op or alert that only dark mode is available
@@ -43,7 +42,6 @@ export default function App() {
       style={{ backgroundColor: '#0a192f', color: '#ffffff' }}
     >
       <Header 
-        LOGO_URL={LOGO_URL} 
         onAdminLogin={() => setIsAdmin(true)} 
         darkMode={true} 
         toggleDarkMode={toggleDarkMode} 
@@ -72,7 +70,7 @@ export default function App() {
         <EquipmentCenter />
         <Catalog />
         {isAdmin && <AiImageGenerator />}
-        <Footer LOGO_URL={LOGO_URL} />
+        <Footer />
       </Suspense>
 
       <BackToTop />

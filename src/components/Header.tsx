@@ -1,13 +1,13 @@
 import React, { useRef, useState, useEffect } from 'react';
+import BrandLogo from './BrandLogo';
 
 interface HeaderProps {
-  LOGO_URL: string;
   onAdminLogin: () => void;
   darkMode: boolean;
   toggleDarkMode: () => void;
 }
 
-export default function Header({ LOGO_URL, onAdminLogin, darkMode, toggleDarkMode }: HeaderProps) {
+export default function Header({ onAdminLogin, darkMode, toggleDarkMode }: HeaderProps) {
   const logoClickCount = useRef(0);
   const [activeSection, setActiveSection] = useState('home');
   const [scrollProgress, setScrollProgress] = useState(0);
@@ -88,7 +88,7 @@ export default function Header({ LOGO_URL, onAdminLogin, darkMode, toggleDarkMod
     <nav className={`fixed top-0 left-0 w-full z-50 backdrop-blur-md border-b transition-colors duration-300 bg-solar-dark/90 border-white/10 text-white`}>
       <div className="container mx-auto px-6 py-4 flex justify-between items-center">
         <div onClick={handleLogoClick} className="cursor-pointer select-none">
-          <img src={LOGO_URL} alt="MgS System Solar" className="h-12 object-contain" />
+          <BrandLogo className="h-12" />
         </div>
         <div className="hidden md:flex space-x-6 lg:space-x-8 font-semibold text-xs lg:text-sm uppercase tracking-wider">
           {navLinks.map((link) => (
