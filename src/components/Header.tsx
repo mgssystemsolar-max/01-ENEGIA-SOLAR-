@@ -24,6 +24,7 @@ export default function Header({ darkMode, toggleDarkMode }: HeaderProps) {
         'home', 
         'quem-somos', 
         'projetos', 
+        'wallbox',
         'calculadora', 
         'financiamento',
         'equipamentos',
@@ -59,6 +60,7 @@ export default function Header({ darkMode, toggleDarkMode }: HeaderProps) {
     { id: 'home', label: 'Início' },
     { id: 'quem-somos', label: 'Quem Somos' },
     { id: 'projetos', label: 'Portfólio' },
+    { id: 'wallbox', label: 'Wallbox' },
     { id: 'calculadora', label: 'Simulador' },
     { id: 'financiamento', label: 'Planos' },
     { id: 'equipamentos', label: 'Equipamentos' },
@@ -74,7 +76,7 @@ export default function Header({ darkMode, toggleDarkMode }: HeaderProps) {
         <a href="#home" className="select-none" aria-label="MgS System Solar - início">
           <BrandLogo className="h-12" />
         </a>
-        <div className="hidden md:flex space-x-6 lg:space-x-8 font-semibold text-xs lg:text-sm uppercase tracking-wider">
+        <div className="hidden md:flex space-x-4 lg:space-x-6 font-semibold text-xs lg:text-sm uppercase tracking-wider">
           {navLinks.map((link) => (
             <a 
               key={link.id}

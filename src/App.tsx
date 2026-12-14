@@ -13,6 +13,7 @@ const Blog = lazy(() => import('./components/Blog'));
 const Portfolio = lazy(() => import('./components/Portfolio'));
 const Testimonials = lazy(() => import('./components/Testimonials'));
 const Expertise = lazy(() => import('./components/Expertise'));
+const Wallbox = lazy(() => import('./components/Wallbox'));
 const SolarKnowledge = lazy(() => import('./components/SolarKnowledge'));
 const MgsAcademy = lazy(() => import('./components/MgsAcademy'));
 const Financing = lazy(() => import('./components/Financing'));
@@ -49,6 +50,7 @@ export default function App() {
       <Suspense fallback={<div className="py-20 text-center text-gray-400">Carregando...</div>}>
         <SolarGuide />
         <Expertise />
+        <Wallbox />
         <Certifications />
         <RegionalImpact />
         <Portfolio />
