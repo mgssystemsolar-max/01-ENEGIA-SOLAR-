@@ -31,6 +31,46 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: 'instalacao-wallbox-juazeiro-do-norte-cariri',
+    title:
+      'Instalação de wallbox em Juazeiro do Norte e no Cariri: potências, segurança e condomínio',
+    category: 'Wallbox e veículos elétricos',
+    dateISO: '2026-12-14',
+    image:
+      'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&q=80&w=800',
+    imageAlt: 'Carro elétrico conectado a um carregador veicular',
+    excerpt:
+      'A MgS System Solar vende e instala wallbox para casa, condomínio e empresa no Cariri. Entenda as potências de 7,4, 11 e 22 kW, as proteções exigidas pela norma e o que avaliar antes da instalação.',
+    body: [
+      'A MgS System Solar passou a oferecer venda e instalação de wallbox, o carregador de parede para veículos elétricos, em Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres. Carregar em casa, no condomínio ou na empresa é prático, mas wallbox não é uma tomada comum: é uma carga alta e contínua, que precisa de circuito próprio, proteções adequadas e vistoria do local antes de qualquer instalação.',
+      'Potências mais comuns: 7,4 kW, 11 kW e 22 kW. O de 7,4 kW trabalha em 220 V mono ou bifásico, com corrente de 32 A, e é o padrão residencial para recarga durante a noite. Os de 11 kW e 22 kW são trifásicos, com 16 A e 32 A por fase, respectivamente, e fazem mais sentido em condomínios, empresas e frotas, quando a rede do local comporta.',
+      'A potência real de recarga é sempre a menor entre três limites: a potência do wallbox, a capacidade da rede elétrica do local e a potência que o carregador de bordo do carro aceita em corrente alternada. Instalar um equipamento de 22 kW em um carro que aceita menos, ou em uma rede que não suporta, não acelera a recarga. Por isso o dimensionamento começa pelo veículo e pela rede, e não pelo equipamento mais potente.',
+      'Segurança conforme a norma: a instalação de recarga veicular segue a ABNT NBR 17019, junto com a NBR 5410, de instalações elétricas de baixa tensão. Na prática, isso significa circuito exclusivo para o ponto de recarga, com disjuntor próprio e condutores dimensionados pela corrente, pela distância e pela queda de tensão.',
+      'A proteção contra choques exige DR de 30 mA individual para o circuito: tipo A combinado com detecção de corrente contínua residual de 6 mA no equipamento, ou DR tipo B. DR do tipo AC não é aceito para essa aplicação. Somam-se a isso DPS contra surtos no quadro, aterramento verificado e medido, identificação do circuito e testes finais, incluindo o teste do DR e uma recarga real com o veículo.',
+      'Em casa, a vistoria confere o quadro elétrico, o tipo de ligação, a distância até a garagem e o melhor ponto de fixação. Em condomínio, entram também a capacidade da rede do prédio, a forma de medição individual do consumo e as regras internas: a avaliação técnica da MgS ajuda a apresentar a proposta ao síndico com as informações certas. Em empresa, o dimensionamento considera quantos veículos vão carregar, em quais horários e se há demanda disponível para mais de um ponto.',
+      'Já tem o equipamento? Se o wallbox veio com o carro ou você já comprou o carregador, a MgS faz a vistoria, confere a compatibilidade com a rede do local e instala com circuito e proteções adequados. Se ainda não tem, trabalhamos com a venda do equipamento sob consulta, sempre dimensionado para o seu veículo e para a sua rede, sem vender potência que não será aproveitada.',
+      'E quem já tem energia solar? Wallbox e sistema fotovoltaico combinam bem: dá para programar a recarga para os horários de maior geração e acompanhar o consumo do carro junto com o da casa. O quanto isso representa na conta depende do seu consumo, do tamanho do sistema, do horário de recarga e das regras de compensação, por isso a análise é feita caso a caso, sem promessa percentual.',
+      'Perguntas frequentes: Preciso de rede trifásica para ter wallbox? Não necessariamente. O modelo residencial de 7,4 kW funciona em 220 V mono ou bifásico; trifásico é exigência dos modelos de 11 e 22 kW.',
+      'Posso ligar o wallbox em uma tomada comum da garagem? Não é o recomendado. A recarga é uma carga contínua e elevada, e a norma pede circuito exclusivo, com proteções próprias. Tomada comum compartilhada com outros usos pode aquecer, desarmar e comprometer a segurança.',
+      'Dá para instalar em apartamento ou condomínio? Em muitos casos, sim, desde que a rede do prédio comporte, exista uma forma de medir o consumo individual e as regras do condomínio permitam. O primeiro passo é a avaliação técnica do local.',
+      'Quanto tempo leva para carregar? Depende do tamanho da bateria, da carga inicial e da potência real de recarga, que é a menor entre wallbox, rede e carro. Na vistoria, calculamos essa estimativa para o seu veículo e para o seu uso.',
+      'Vocês vendem o equipamento ou só instalam? Os dois caminhos são possíveis: venda sob consulta, com o equipamento dimensionado para o seu caso, ou instalação do carregador que você já tem. Em qualquer situação, a instalação começa com vistoria.',
+      'Quer saber qual wallbox faz sentido para o seu carro e para a sua rede? Veja a seção de carregadores veiculares nesta página, em /#wallbox, e fale com a MgS System Solar no WhatsApp (88) 98836-0143. Informe o modelo do veículo, a cidade e se você já tem o equipamento. Atendemos Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres.',
+    ],
+    keywords: [
+      'instalação de wallbox',
+      'carregador de carro elétrico',
+      'wallbox Juazeiro do Norte',
+      'wallbox no Cariri',
+      'NBR 17019',
+      'recarga veicular em condomínio',
+    ],
+    city: 'Juazeiro do Norte',
+    ctaLabel: 'Pedir orçamento de wallbox no WhatsApp',
+    ctaMessage:
+      'Olá, MgS System Solar! Li o artigo sobre instalação de wallbox e quero um orçamento. Meu veículo é ___, moro em ___ e já tenho o equipamento: sim/não.',
+  },
+  {
     slug: 'novas-regras-energia-solar-2026-lei-14300',
     title: 'Novas regras da Energia Solar em 2026: O que muda?',
     category: 'Legislação',

@@ -125,7 +125,20 @@ export default function Blog() {
               <h3 className="text-2xl sm:text-4xl font-black text-white mb-6">{selected.title}</h3>
               {selected.body.map((paragraph, index) => (
                 <p key={index} className="text-gray-300 leading-relaxed mb-5">
-                  {paragraph}
+                  {paragraph.split('/#wallbox').map((part, partIndex, parts) => (
+                    <React.Fragment key={partIndex}>
+                      {part}
+                      {partIndex < parts.length - 1 && (
+                        <a
+                          href="/#wallbox"
+                          onClick={() => setSelected(null)}
+                          className="text-solar-orange font-bold underline decoration-solar-orange/40 hover:decoration-solar-orange"
+                        >
+                          /#wallbox
+                        </a>
+                      )}
+                    </React.Fragment>
+                  ))}
                 </p>
               ))}
               {selected.keywords.length > 0 && (
