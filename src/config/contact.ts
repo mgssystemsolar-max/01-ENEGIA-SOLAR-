@@ -19,3 +19,7 @@ export const QUOTE_WHATSAPP_LINK = whatsappLink(
 export const EMERGENCY_WHATSAPP_LINK = whatsappLink(
   'Olá, MgS System Solar! Preciso de atendimento de urgência. Meu inversor/sistema apresenta o seguinte problema: ___.',
 );
+
+export const WALLBOX_WHATSAPP_LINK = whatsappLink(
+  'Olá, MgS System Solar! Quero um orçamento de instalação de wallbox (carregador de carro elétrico). Meu veículo é ___ , moro em ___ e já tenho o equipamento: sim/não.',
+);
