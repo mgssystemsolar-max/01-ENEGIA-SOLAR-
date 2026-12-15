@@ -11,6 +11,8 @@
  * Regras de conteúdo: sem preço, promoção, promessa de economia/resultado
  * nem cliente identificável. CTA sempre para o WhatsApp oficial.
  */
+import { manutencaoPreventivaAntesDepois } from '../assets/manutencaoPreventiva';
+
 export interface BlogPost {
   slug: string;
   title: string;
@@ -30,6 +32,43 @@ export interface BlogPost {
 }
 
 export const posts: BlogPost[] = [
+  {
+    slug: 'manutencao-preventiva-energia-solar-juazeiro-do-norte-sujeira-sombra',
+    title:
+      'Manutenção preventiva de energia solar em Juazeiro do Norte: sujeira e sombra derrubam a geração',
+    category: 'Manutenção preventiva',
+    dateISO: '2026-12-15',
+    image: manutencaoPreventivaAntesDepois,
+    imageAlt:
+      'Antes e depois de manutenção preventiva em sistema solar: antes, sujeira e folha de bananeira sombreando os módulos; depois, módulos limpos',
+    excerpt:
+      'Folha de bananeira sobre o módulo e sujeira acumulada: é assim que um sistema solar perde geração sem o dono perceber. Veja o antes e o depois de um atendimento real da MgS e o que inclui a manutenção preventiva.',
+    body: [
+      'Na foto deste artigo, de um atendimento real da MgS System Solar, o antes mostra o problema: folha de bananeira sobre os módulos, parte do arranjo sombreada pela vegetação e sujeira acumulada na superfície. No depois, os módulos estão limpos e livres da folha. Sem identificar cliente nem local, esse antes e depois resume o que mais derruba a geração de um sistema solar no dia a dia: sujeira e sombra.',
+      'Sujeira acumulada — poeira, fuligem, folhas e dejetos — bloqueia parte da luz que deveria chegar às células. A perda é gradual: o sistema continua gerando, a conta sobe aos poucos e muita gente só percebe meses depois, comparando com o mesmo período do ano anterior.',
+      'Vegetação e sombra parcial são ainda mais traiçoeiras. Uma folha, um galho ou uma árvore que cresceu sombreando só parte do arranjo reduz a geração daquele trecho e, com o tempo, pode favorecer ponto quente nas células sombreadas: a célula que não gera passa a dissipar energia das vizinhas e aquece mais que o restante do módulo. Ponto quente repetido encurta a vida útil do módulo e, em casos extremos, vira risco.',
+      'O que inclui a manutenção preventiva da MgS: limpeza dos módulos com método adequado, sem produto abrasivo; retirada ou afastamento da vegetação que sombreia o arranjo, com orientação sobre poda; inspeção visual de módulos, estrutura, cabos e conectores; termografia para identificar ponto quente e conexão aquecendo; e conferência das conexões e do inversor, incluindo alarmes e histórico de geração.',
+      'Quando chamar: se o aplicativo do inversor mostra geração caindo em meses parecidos, sem mudança de clima que explique; se há vegetação crescendo perto do telhado ou folhas sobre os módulos; se o inversor apresenta alarme recorrente; ou se o sistema nunca passou por uma inspeção desde a instalação. Acompanhar a geração pelo aplicativo, comparando meses semelhantes, é o jeito mais simples de perceber a queda cedo.',
+      'Não suba no telhado para limpar módulo sem equipamento e treinamento: além do risco de queda, há risco elétrico e de danificar o vidro ou a moldura do módulo com produto ou ferramenta inadequados. Limpeza e inspeção em altura são serviço de equipe equipada.',
+      'Perguntas frequentes: De quanto em quanto tempo devo fazer a manutenção preventiva? Depende do entorno: perto de vegetação, estrada de terra ou muita poeira, a sujeira e a sombra voltam mais rápido. O acompanhamento da geração pelo aplicativo indica a hora de inspecionar, sem depender só do calendário.',
+      'Sombra de uma folha só faz diferença mesmo? Faz. Sombra parcial reduz a geração do trecho sombreado e pode favorecer ponto quente nas células com o tempo, como mostra a foto do antes deste artigo.',
+      'A limpeza resolve qualquer queda de geração? Nem sempre. Se depois da limpeza e do afastamento da vegetação a geração não voltar ao esperado, a inspeção e a termografia ajudam a localizar conector, cabo, módulo ou inversor com problema.',
+      'Vocês atendem sistema instalado por outra empresa? Sim. A manutenção preventiva e o diagnóstico são feitos também em sistemas que a MgS não instalou, com registro do que foi encontrado e do que foi feito.',
+      'Seu sistema está gerando menos do que antes? Fale com a MgS System Solar no WhatsApp (88) 98836-0143 e conte o que você percebeu: queda de geração, sombra, sujeira ou alarme no inversor. Atendemos Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres.',
+    ],
+    keywords: [
+      'manutenção preventiva energia solar',
+      'limpeza de painel solar Juazeiro do Norte',
+      'sombra em painel solar',
+      'ponto quente módulo fotovoltaico',
+      'termografia fotovoltaica',
+      'manutenção solar no Cariri',
+    ],
+    city: 'Juazeiro do Norte',
+    ctaLabel: 'Pedir manutenção preventiva no WhatsApp',
+    ctaMessage:
+      'Olá, MgS System Solar! Li o artigo sobre manutenção preventiva e meu sistema está gerando menos. Moro em ___ e percebi: sujeira/sombra/queda de geração/alarme no inversor.',
+  },
   {
     slug: 'instalacao-wallbox-juazeiro-do-norte-cariri',
     title:
