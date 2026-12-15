@@ -33,6 +33,38 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: 'emergencia-inversor-solar-24-horas-juazeiro-do-norte-cariri',
+    title:
+      'Inversor solar parou em Juazeiro do Norte? Emergência 24 horas no Cariri: o que fazer',
+    category: 'Emergência e manutenção',
+    dateISO: '2026-12-15',
+    image:
+      'https://images.unsplash.com/photo-1592833159155-c62df1b65634?auto=format&fit=crop&q=80&w=800',
+    imageAlt: 'Técnico inspecionando painéis solares',
+    excerpt:
+      'Inversor parado, alarme ou geração zerada não é só prejuízo na conta: falha elétrica em sistema fotovoltaico pode virar risco de incêndio. Veja o que observar, o que não fazer e quando chamar a emergência 24 horas da MgS System Solar.',
+    body: [
+      'Se o inversor parou, o aplicativo mostra alarme ou a geração caiu a zero em pleno sol, o sistema está pedindo diagnóstico — não espera. A MgS System Solar atende urgência e emergência 24 horas para diagnóstico e reparo de inversores e sistemas fotovoltaicos em Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres.',
+      'Por que a pressa importa: conector frouxo, cabo danificado, aquecimento anormal em módulo ou inversor e falha de proteção podem evoluir para ponto quente e, no limite, incêndio. Quanto antes a causa é identificada, menor o risco e menor o tempo com o sistema parado.',
+      'O que você pode observar antes de chamar: a mensagem ou o código de erro no visor/aplicativo do inversor, se há cheiro de queimado, ruído estranho, disjuntor desarmado ou sinal visível de aquecimento. Anote ou fotografe o erro — isso acelera o diagnóstico. Não abra o inversor nem mexa em cabos e conectores: há tensão contínua dos módulos mesmo com o sistema desligado da rede.',
+      'Em caso de incêndio, fumaça ou chama, a prioridade é a segurança das pessoas: acione primeiro o Corpo de Bombeiros pelo 193 e afaste-se do local. Só depois, com a situação controlada, chame a assistência técnica para avaliar o sistema.',
+      'Como é o atendimento da MgS: diagnóstico da falha no inversor e no arranjo fotovoltaico, conferência de conexões e proteções, inspeção visual e, quando indicado, análise termográfica para enxergar aquecimento que o olho não vê. A partir do diagnóstico, você recebe a orientação do reparo necessário — também atendemos sistemas instalados por outra empresa.',
+      'Perguntas frequentes: O atendimento de emergência funciona de madrugada e fim de semana? Sim, o regime de urgência e emergência é 24 horas para falhas em inversores e módulos fotovoltaicos. Preciso desligar o sistema? Se houver cheiro de queimado, fumaça ou aquecimento visível, afaste-se e ligue 193; nos demais casos, siga a orientação que passarmos no primeiro contato. Vocês atendem quais cidades? Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres.',
+      'Inversor parado ou sistema com falha agora? Fale com a MgS System Solar no WhatsApp (88) 98836-0143, informe sua cidade e o erro que aparece no inversor. Em incêndio, ligue 193 primeiro.',
+    ],
+    keywords: [
+      'emergência energia solar 24 horas',
+      'inversor solar parou',
+      'reparo de inversor Juazeiro do Norte',
+      'manutenção solar no Cariri',
+      'diagnóstico sistema fotovoltaico',
+    ],
+    city: 'Juazeiro do Norte',
+    ctaLabel: 'Chamar emergência 24h no WhatsApp',
+    ctaMessage:
+      'Olá, MgS System Solar! Meu inversor parou / meu sistema solar está com falha. Moro em ___ e o erro que aparece é: ___.',
+  },
+  {
     slug: 'manutencao-preventiva-energia-solar-juazeiro-do-norte-sujeira-sombra',
     title:
       'Manutenção preventiva de energia solar em Juazeiro do Norte: sujeira e sombra derrubam a geração',
