@@ -5,21 +5,27 @@ export default function HotmartBanner() {
   const courses = [
     {
       title: "Pacote Profissional Solar",
-      description: "O treinamento definitivo para você dominar a instalação e manutenção de sistemas solares. Torne-se um profissional requisitado no mercado.",
+      description: "Curso prático, guias técnicos e ferramentas digitais para integradores e empreendedores do setor solar organizarem seus serviços.",
+      price: "R$ 49,90",
+      priceNote: "Promoção de lançamento (preço base R$ 97,97)",
       link: "https://go.hotmart.com/B104278532G",
       icon: "fas fa-tools",
       highlight: true
     },
     {
-      title: "Projetista Fotovoltaico",
-      description: "Aprenda a elaborar projetos fotovoltaicos completos e aprová-los nas concessionárias. Escale seus ganhos trabalhando nos bastidores.",
+      title: "Formação Projetista Fotovoltaico Completa",
+      description: "Conteúdo sobre projeto e homologação fotovoltaica, do iniciante à homologação. Confira a grade completa antes da inscrição.",
+      price: "R$ 380,00",
+      priceNote: "Preço atual na Hotmart",
       link: "https://go.hotmart.com/K104298527J",
       icon: "fas fa-drafting-compass",
       highlight: false
     },
     {
-      title: "Kit de Dimensionamento",
-      description: "Ferramentas e planilhas para apoiar o dimensionamento de sistemas on-grid e off-grid. Confira o conteúdo antes da compra.",
+      title: "Kit Profissional de Dimensionamento Fotovoltaico",
+      description: "Planilhas automáticas para apoiar o dimensionamento de sistemas fotovoltaicos. Confira o conteúdo antes da compra.",
+      price: "R$ 49,99",
+      priceNote: "Promoção (preço base R$ 97,97)",
       link: "https://go.hotmart.com/O104313065T",
       icon: "fas fa-calculator",
       highlight: false
@@ -40,7 +46,7 @@ export default function HotmartBanner() {
             Capacitação <span className="text-[#FF6B00] underline decoration-[#FF6B00]/30">Profissional Solar</span>
           </h2>
           <p className="text-gray-300 text-lg max-w-2xl mx-auto">
-            Acelere sua carreira no mercado que mais cresce no Brasil. Escolha o treinamento ideal para o seu momento e comece a faturar com energia solar.
+            Formação técnica e ferramentas para profissionais e interessados no setor solar. Confira o conteúdo e as condições de cada produto na Hotmart antes da compra.
           </p>
         </div>
 
@@ -69,9 +75,14 @@ export default function HotmartBanner() {
               </div>
 
               <h3 className="text-2xl font-bold text-white mb-4">{course.title}</h3>
-              <p className="text-gray-400 mb-8 flex-grow leading-relaxed">
+              <p className="text-gray-400 mb-6 flex-grow leading-relaxed">
                 {course.description}
               </p>
+
+              <div className="mb-6">
+                <span className="text-3xl font-black text-white">{course.price}</span>
+                <span className="block text-xs text-gray-400 mt-1">{course.priceNote}</span>
+              </div>
 
               <a 
                 href={course.link}
@@ -84,7 +95,7 @@ export default function HotmartBanner() {
                 }`}
               >
                 <i className="fas fa-graduation-cap"></i>
-                Garantir Minha Vaga
+                Ver na Hotmart
               </a>
             </motion.div>
           ))}

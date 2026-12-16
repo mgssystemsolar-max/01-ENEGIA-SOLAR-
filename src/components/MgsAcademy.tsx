@@ -5,39 +5,58 @@ export default function MgsAcademy() {
   const courses = [
     {
       title: "Pacote Profissional Solar",
-      subtitle: "(Curso + Ferramentas)",
-      description: "A solução completa para quem quer ser mestre no setor.",
-      link: "https://pay.hotmart.com/B104278532G",
-      cta: "QUERO O PACOTE COMPLETO",
+      subtitle: "Curso e Ferramentas",
+      description: "Curso prático, guias técnicos e ferramentas digitais para integradores e empreendedores do setor solar organizarem seus serviços.",
+      price: "R$ 49,90",
+      priceNote: "Promoção de lançamento (preço base R$ 97,97)",
+      link: "https://go.hotmart.com/B104278532G",
+      cta: "Ver na Hotmart",
       icon: "fa-graduation-cap",
       color: "from-orange-400 to-red-500"
     },
     {
+      title: "Kit Profissional de Dimensionamento",
+      subtitle: "Fotovoltaico",
+      description: "Planilhas automáticas para apoiar o dimensionamento de sistemas fotovoltaicos. Confira o conteúdo completo antes da compra.",
+      price: "R$ 49,99",
+      priceNote: "Promoção (preço base R$ 97,97)",
+      link: "https://go.hotmart.com/O104313065T",
+      cta: "Ver na Hotmart",
+      icon: "fa-bolt",
+      color: "from-yellow-400 to-orange-500"
+    },
+    {
       title: "Máquina de Campo v26.0 Master",
       subtitle: "",
-      description: "O aplicativo definitivo para vistorias técnicas de alta precisão.",
+      description: "Ferramenta web para celular voltada ao dimensionamento em campo e à geração de orçamentos em PDF, com planilha de dimensionamento de strings.",
+      price: "R$ 380,00",
+      priceNote: "Preço atual na Hotmart",
       link: "https://go.hotmart.com/S104554304N",
-      cta: "ACESSAR FERRAMENTA",
+      cta: "Ver na Hotmart",
       icon: "fa-cogs",
       color: "from-blue-400 to-blue-600"
     },
     {
-      title: "Formação Projetista Fotovoltaico",
-      subtitle: "Completa",
-      description: "Conteúdo sobre projeto e homologação fotovoltaica. Confira a grade completa antes da inscrição.",
-      link: "https://go.hotmart.com/K104298527J",
-      cta: "INICIAR FORMAÇÃO",
-      icon: "fa-drafting-compass",
-      color: "from-green-400 to-emerald-600"
+      title: "Solar String Pro",
+      subtitle: "",
+      description: "Ferramenta para o cálculo de strings em série e paralelo, considerando a tensão máxima do inversor e os MPPTs do projeto.",
+      price: "R$ 299,90",
+      priceNote: "Preço atual na Hotmart",
+      link: "https://go.hotmart.com/R104980404T",
+      cta: "Ver na Hotmart",
+      icon: "fa-project-diagram",
+      color: "from-purple-400 to-indigo-600"
     },
     {
-      title: "Kit Profissional de Dimensionamento",
-      subtitle: "Fotovoltaico",
-      description: "Pare de perder tempo! Planilhas e métodos de cálculo ultrarrápidos.",
-      link: "https://go.hotmart.com/O104313065T",
-      cta: "BAIXAR KIT AGORA",
-      icon: "fa-bolt",
-      color: "from-yellow-400 to-orange-500"
+      title: "Formação Projetista Fotovoltaico Completa",
+      subtitle: "Do Iniciante à Homologação",
+      description: "Conteúdo sobre projeto e homologação fotovoltaica. Confira a grade completa e as condições antes da inscrição.",
+      price: "R$ 380,00",
+      priceNote: "Preço atual na Hotmart",
+      link: "https://go.hotmart.com/K104298527J",
+      cta: "Ver na Hotmart",
+      icon: "fa-drafting-compass",
+      color: "from-green-400 to-emerald-600"
     }
   ];
 
@@ -54,7 +73,7 @@ export default function MgsAcademy() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {courses.map((course, index) => (
             <motion.div 
               key={index}
@@ -76,9 +95,14 @@ export default function MgsAcademy() {
                   </span>
                 )}
                 
-                <p className="text-gray-400 text-sm mb-8 leading-relaxed flex-grow">
+                <p className="text-gray-400 text-sm mb-6 leading-relaxed flex-grow">
                   {course.description}
                 </p>
+
+                <div className="mb-6">
+                  <span className="text-3xl font-black text-white">{course.price}</span>
+                  <span className="block text-xs text-gray-400 mt-1">{course.priceNote}</span>
+                </div>
 
                 <a 
                   href={course.link}
