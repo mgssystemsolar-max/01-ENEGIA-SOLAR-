@@ -33,6 +33,42 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: 'planta-solar-orfa-juazeiro-do-norte-empresa-fechou',
+    title:
+      'Planta solar órfã em Juazeiro do Norte: a empresa que instalou fechou, e agora?',
+    category: 'Manutenção e monitoramento',
+    dateISO: '2026-12-16',
+    image:
+      'https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&q=80&w=800',
+    imageAlt: 'Módulos fotovoltaicos instalados em telhado sob sol forte',
+    excerpt:
+      'A empresa que instalou seu sistema fotovoltaico fechou, você perdeu o acesso ao monitoramento e a geração caiu? Veja como recuperar o acesso junto ao fabricante, limpar e inspecionar os módulos e voltar a acompanhar a geração.',
+    body: [
+      'Planta órfã é o nome que damos ao sistema solar cuja empresa instaladora fechou ou sumiu: o dono fica sem suporte, muitas vezes sem acesso ao aplicativo de monitoramento, e sem saber se a geração que aparece na conta está certa. No Cariri, a MgS System Solar atende esse caso em Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres, assumindo manutenção e monitoramento de sistemas instalados por outra empresa.',
+      'Um atendimento recente resume o problema, sem identificar cliente nem local: a empresa que instalou havia fechado, o cliente estava sem acesso ao monitoramento e os módulos estavam muito sujos. No momento da visita, um inversor de 6 kW gerava só 2,2 kW. Fizemos a limpeza dos módulos e assumimos a manutenção e o monitoramento da planta, incluindo a regularização do acesso à geração junto ao fabricante.',
+      'O primeiro passo é recuperar o acesso ao monitoramento. Em geral, isso é feito junto ao fabricante do inversor, com os dados do equipamento e do proprietário, para transferir ou recriar o acesso à planta no aplicativo. Sem monitoramento, ninguém percebe queda de geração, alarme ou inversor parado — o prejuízo aparece só na conta de energia, meses depois.',
+      'O segundo passo é inspecionar o sistema como ele está hoje: limpeza dos módulos quando há sujeira acumulada, inspeção visual de módulos, estrutura, cabos e conectores, conferência das proteções e do inversor, incluindo alarmes e histórico. Quando indicado, a análise termográfica ajuda a enxergar ponto quente e conexão aquecendo, que o olho não vê.',
+      'Sujeira acumulada merece atenção especial no Cariri, com período seco longo e muita poeira. Módulo muito sujo bloqueia parte da luz e derruba a geração de forma gradual: o sistema continua funcionando, mas entrega menos do que poderia. A limpeza deve ser feita com método adequado, sem produto abrasivo e sem subir no telhado sem equipamento e treinamento.',
+      'Também vale conferir a parte documental: projeto e homologação junto à concessionária, dados do inversor e dos módulos e quem responde tecnicamente pelo sistema hoje. Se algo precisar ser regularizado, isso é levantado na visita e orientado caso a caso, sem promessa genérica.',
+      'Perguntas frequentes: Vocês assumem sistema instalado por outra empresa? Sim, esse é justamente o atendimento de planta órfã: manutenção, limpeza, inspeção e monitoramento. E se eu não tiver mais nenhum documento da instalação? Traga o que tiver — conta de energia, fotos do inversor e dos módulos já ajudam a começar o levantamento.',
+      'Perdi o acesso ao aplicativo, tem como recuperar? Na maioria dos casos, o acesso é regularizado junto ao fabricante do inversor, com os dados do equipamento e do proprietário. O caminho exato depende da marca e do que ficou registrado na instalação original.',
+      'A geração caiu e eu não sei por quê, por onde começar? Pelo monitoramento e pela inspeção: sujeira, sombra nova, conector, módulo ou inversor com problema aparecem no diagnóstico, em vez de troca de peça no achismo.',
+      'Se a empresa que instalou seu sistema sumiu, ou sua geração caiu e você não sabe por quê, fale com a MgS System Solar no WhatsApp (88) 98836-0143. Atendemos Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres, com urgência e emergência 24 horas para falhas em inversores e módulos. Em caso de incêndio, acione primeiro o Corpo de Bombeiros pelo 193.',
+    ],
+    keywords: [
+      'planta solar órfã',
+      'empresa de energia solar fechou',
+      'recuperar acesso monitoramento inversor',
+      'manutenção sistema solar Juazeiro do Norte',
+      'limpeza de módulos fotovoltaicos',
+      'manutenção solar no Cariri',
+    ],
+    city: 'Juazeiro do Norte',
+    ctaLabel: 'Assumir minha planta no WhatsApp',
+    ctaMessage:
+      'Olá, MgS System Solar! Li o artigo sobre planta solar órfã. A empresa que instalou meu sistema fechou/sumiu e preciso de manutenção e monitoramento. Moro em ___.',
+  },
+  {
     slug: 'emergencia-inversor-solar-24-horas-juazeiro-do-norte-cariri',
     title:
       'Inversor solar parou em Juazeiro do Norte? Emergência 24 horas no Cariri: o que fazer',
