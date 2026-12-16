@@ -57,7 +57,41 @@ export default function MgsAcademy() {
       cta: "Ver na Hotmart",
       icon: "fa-drafting-compass",
       color: "from-green-400 to-emerald-600"
+    }    ,
+    {
+      title: "Planilha de Dimensionamento Solar MgS",
+      subtitle: "Ferramenta Digital",
+      description: "Planilha profissional para dimensionar sistema fotovoltaico a partir do consumo e da conta de energia, com cálculo de módulos e inversor e resumo para apresentar ao cliente.",
+      price: "R$ 49,90",
+      priceNote: "Preço atual na Hotmart",
+      link: "https://go.hotmart.com/M109008257Y",
+      cta: "Ver na Hotmart",
+      icon: "fa-table",
+      color: "from-amber-400 to-orange-600"
+    },
+    {
+      title: "Planilha Sistema Híbrido e Baterias BESS MgS",
+      subtitle: "Ferramenta Digital",
+      description: "Planilha para dimensionar sistema híbrido com baterias: cargas críticas, banco de baterias e inversor, custos e cenários BESS, com proposta para o cliente.",
+      price: "R$ 99,99",
+      priceNote: "Preço atual na Hotmart",
+      link: "https://go.hotmart.com/G109008426X",
+      cta: "Ver na Hotmart",
+      icon: "fa-battery-full",
+      color: "from-teal-400 to-emerald-600"
+    },
+    {
+      title: "Banco de Dados Wallbox MgS",
+      subtitle: "Ferramenta Digital",
+      description: "Base prática para quem vende e instala carregador de carro elétrico: catálogo de carregadores, dimensionamento, checklist de instalação e orçamento rápido.",
+      price: "R$ 79,90",
+      priceNote: "Preço atual na Hotmart",
+      link: "https://go.hotmart.com/F109008547P",
+      cta: "Ver na Hotmart",
+      icon: "fa-charging-station",
+      color: "from-sky-400 to-blue-600"
     }
+
   ];
 
   return (
