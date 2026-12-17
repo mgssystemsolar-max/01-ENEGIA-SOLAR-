@@ -23,3 +23,9 @@ export const EMERGENCY_WHATSAPP_LINK = whatsappLink(
 export const WALLBOX_WHATSAPP_LINK = whatsappLink(
   'Olá, MgS System Solar! Quero um orçamento de instalação de wallbox (carregador de carro elétrico). Meu veículo é ___ , moro em ___ e já tenho o equipamento: sim/não.',
 );
+
+export const WHATSAPP_CHANNEL_LINK =
+  'https://whatsapp.com/channel/0029VbEO3YOC6Zvdj2QW4t00';
+
+export const GOOGLE_REVIEW_LINK =
+  'https://search.google.com/local/writereview?placeid=ChIJC4klaMB5oQcRZhyRQttJqek';

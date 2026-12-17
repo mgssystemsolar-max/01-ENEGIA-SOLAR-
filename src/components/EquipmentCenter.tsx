@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'motion/react';
+import { WHATSAPP_CHANNEL_LINK } from '../config/contact';
 
 export default function EquipmentCenter() {
   const reviews = [
@@ -7,12 +8,6 @@ export default function EquipmentCenter() {
       name: "João P.",
       location: "Crato, CE",
       text: "Comprei o inversor off-grid recomendado pelo Márcio e a instalação foi um sucesso. Adeus quedas de energia!",
-      rating: 5
-    },
-    {
-      name: "Maria S.",
-      location: "Juazeiro do Norte, CE",
-      text: "A vitrine da Amazon facilitou muito a compra dos cabos e conectores. Tudo chegou rápido e com qualidade garantida.",
       rating: 5
     },
     {
@@ -25,34 +20,34 @@ export default function EquipmentCenter() {
 
   const equipmentLinks = [
     {
-      title: "Sistemas Off-Grid",
-      subtitle: "Inversores e Baterias",
-      description: "Inversores e baterias para sistemas híbridos e off-grid, dimensionados conforme a carga e a autonomia desejada.",
-      icon: "fas fa-car-battery",
-      link: "https://www.amazon.com.br/shop/marciogoncalvesda176/list/39BLN8QUJFRUX",
-      buttonText: "Ver Lista na Amazon",
+      title: "Catálogo Direto",
+      subtitle: "Compre pelo WhatsApp",
+      description: "Fale diretamente com a MgS, tire dúvidas técnicas e pergunte sobre serviços e produtos disponíveis localmente.",
+      icon: "fab fa-whatsapp",
+      link: "https://wa.me/5588988360143?text=Ol%C3%A1%2C%20MgS%20System%20Solar!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20equipamentos%20e%20servi%C3%A7os.",
+      buttonText: "Acessar Catálogo",
       highlight: true,
       color: "from-orange-500 to-yellow-500"
     },
     {
-      title: "Vitrine Completa",
-      subtitle: "Nossa Loja Amazon",
-      description: "Explore todos os equipamentos, ferramentas e acessórios recomendados pela MgS System Solar para o seu projeto fotovoltaico.",
-      icon: "fab fa-amazon",
-      link: "https://www.amazon.com.br/shop/marciogoncalvesda176",
-      buttonText: "Acessar Vitrine",
-      highlight: false,
-      color: "from-blue-500 to-cyan-500"
-    },
-    {
-      title: "Catálogo Direto",
-      subtitle: "Compre pelo WhatsApp",
-      description: "Fale diretamente com nossa equipe, tire dúvidas técnicas e pergunte sobre serviços e produtos disponíveis localmente.",
-      icon: "fab fa-whatsapp",
-      link: "https://wa.me/5588988360143?text=Ol%C3%A1%2C%20MgS%20System%20Solar!%20Quero%20informa%C3%A7%C3%B5es%20sobre%20equipamentos%20e%20servi%C3%A7os.",
-      buttonText: "Acessar Catálogo",
+      title: "Canal do WhatsApp",
+      subtitle: "Dicas e bastidores MgS",
+      description: "Acompanhe dicas de energia solar, manutenção, emergência 24h e bastidores das obras da MgS no Cariri.",
+      icon: "fas fa-bullhorn",
+      link: WHATSAPP_CHANNEL_LINK,
+      buttonText: "Seguir o Canal",
       highlight: false,
       color: "from-green-500 to-emerald-500"
+    },
+    {
+      title: "MgS Academy",
+      subtitle: "Cursos e ferramentas",
+      description: "Formação e ferramentas digitais da MgS para integradores e projetistas, com venda pela Hotmart.",
+      icon: "fas fa-graduation-cap",
+      link: "#academy",
+      buttonText: "Ver a Academy",
+      highlight: false,
+      color: "from-blue-500 to-cyan-500"
     }
   ];
 
@@ -88,7 +83,7 @@ export default function EquipmentCenter() {
             >
               {item.highlight && (
                 <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-solar-orange text-white text-xs font-bold uppercase tracking-wider py-1 px-4 rounded-full shadow-lg">
-                  Mais Vendidos
+                  Recomendado
                 </div>
               )}
 
@@ -127,7 +122,7 @@ export default function EquipmentCenter() {
             </h3>
             <p className="text-gray-400">Quem comprou com nossas recomendações, aprova e confia.</p>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto">
             {reviews.map((review, index) => (
               <motion.div
                 key={index}
@@ -159,19 +154,6 @@ export default function EquipmentCenter() {
           </div>
         </div>
 
-        {/* Shopee Teaser */}
-        <div className="mt-12 text-center">
-          <p className="text-gray-500 text-sm font-medium flex items-center justify-center gap-2">
-            <i className="fas fa-clock"></i> Em breve: Nossa loja oficial na Shopee!
-          </p>
-        </div>
-
-        {/* Amazon Affiliate Disclaimer */}
-        <div className="mt-16 pt-8 border-t border-white/10 text-center max-w-3xl mx-auto">
-          <p className="text-gray-500 text-xs leading-relaxed">
-            <strong>Aviso Legal de Afiliado:</strong> A MgS System Solar (Márcio Gonçalves) é participante do Programa de Associados da Amazon, um programa de afiliados desenvolvido para proporcionar um meio de sites ganharem taxas de publicidade vinculando e anunciando na Amazon.com.br. Como Associado Amazon, ganhamos com compras qualificadas. Isso não altera o preço final dos produtos para você.
-          </p>
-        </div>
       </div>
     </section>
   );

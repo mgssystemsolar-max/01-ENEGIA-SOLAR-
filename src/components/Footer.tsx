@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import BrandLogo from './BrandLogo';
+import { WHATSAPP_CHANNEL_LINK, GOOGLE_REVIEW_LINK } from '../config/contact';
 
 export default function Footer() {
   const [showJesus, setShowJesus] = useState(false);
@@ -9,15 +10,16 @@ export default function Footer() {
       <div className="container mx-auto px-6 text-center md:text-left grid grid-cols-1 md:grid-cols-3 gap-12">
         <div>
           <div className="mb-6 flex justify-center md:justify-start"><BrandLogo className="h-16" /></div>
-          <p className="text-gray-400 text-sm">Projeto, instalação, homologação, manutenção e emergência em energia solar em Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres.</p>
+          <p className="text-gray-400 text-sm">Projeto, instalação, homologação, manutenção e emergência em energia solar em Juazeiro do Norte e no Cariri, com atendimento no local do cliente.</p>
+          <p className="text-solar-orange text-sm font-bold mt-3">Técnico em Eletrotécnica • CRT-02</p>
         </div>
         <div>
           <h4 className="font-bold text-lg mb-6 border-l-4 border-solar-orange pl-4 uppercase text-white">Redes Sociais</h4>
           <div className="flex flex-col items-center md:items-start space-y-4 text-gray-400">
-            <a href="https://www.instagram.com/marciogoncalvesda176/" target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition flex items-center gap-3">
+            <a href="https://www.instagram.com/mgssystemsolar/" target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition flex items-center gap-3">
               <i className="fab fa-instagram text-2xl text-solar-orange w-6 text-center"></i> Instagram
             </a>
-            <a href="https://www.facebook.com/profile.php?id=61577300515359&locale=pt_BR" target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition flex items-center gap-3">
+            <a href="https://www.facebook.com/mgssystemsolar" target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition flex items-center gap-3">
               <i className="fab fa-facebook text-2xl text-solar-orange w-6 text-center"></i> Facebook
             </a>
             <a href="https://www.youtube.com/@mgssystemsolar" target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition flex items-center gap-3">
@@ -26,15 +28,21 @@ export default function Footer() {
             <a href="https://wa.me/5588988360143?text=Ol%C3%A1%2C%20MgS%20System%20Solar!%20Quero%20um%20or%C3%A7amento%20de%20energia%20solar." target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition flex items-center gap-3">
               <i className="fab fa-whatsapp text-2xl text-solar-orange w-6 text-center"></i> WhatsApp
             </a>
+            <a href={WHATSAPP_CHANNEL_LINK} target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition flex items-center gap-3">
+              <i className="fas fa-bullhorn text-2xl text-solar-orange w-6 text-center"></i> Canal do WhatsApp
+            </a>
+            <a href={GOOGLE_REVIEW_LINK} target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition flex items-center gap-3">
+              <i className="fab fa-google text-2xl text-solar-orange w-6 text-center"></i> Avalie no Google
+            </a>
           </div>
         </div>
         <div>
-          <h4 className="font-bold text-lg mb-6 border-l-4 border-solar-orange pl-4 uppercase text-white">Contato & Endereço</h4>
+          <h4 className="font-bold text-lg mb-6 border-l-4 border-solar-orange pl-4 uppercase text-white">Contato & Área de Atendimento</h4>
           <div className="text-gray-400 text-sm space-y-4">
             <p>
-              <a href="mailto:mgssystemsolarclientes@gmail.com" className="hover:text-solar-orange transition flex items-center justify-center md:justify-start gap-2">
+              <a href="mailto:mgssystemsolar@gmail.com" className="hover:text-solar-orange transition flex items-center justify-center md:justify-start gap-2">
                 <i className="fas fa-envelope text-solar-orange"></i>
-                mgssystemsolarclientes@gmail.com
+                mgssystemsolar@gmail.com
               </a>
             </p>
             <p>
@@ -42,26 +50,19 @@ export default function Footer() {
                 <i className="fab fa-whatsapp text-solar-orange"></i> (88) 98836-0143
               </a>
             </p>
-            <p>
-              <a
-                href="https://www.google.com/maps/search/?api=1&query=Rua+Mozart+Cardoso+de+Alencar%2C+Novo+Juazeiro%2C+Juazeiro+do+Norte+-+CE%2C+63030-612"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hover:text-solar-orange transition flex items-start justify-center md:justify-start gap-2"
-              >
-                <i className="fas fa-map-marker-alt text-solar-orange mt-1"></i>
-                <span>
-                  Rua Mozart Cardoso de Alencar, Novo Juazeiro<br/>
-                  Juazeiro do Norte - CE, 63030-612
-                </span>
-              </a>
+            <p className="flex items-start justify-center md:justify-start gap-2">
+              <i className="fas fa-map-marker-alt text-solar-orange mt-1"></i>
+              <span>
+                Juazeiro do Norte e Cariri — atendimento no local do cliente<br/>
+                Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres
+              </span>
             </p>
             <p>
               <i className="fas fa-clock text-solar-orange"></i> Comercial: segunda a sexta, das 8h às 18h.<br/>
               Urgência/emergência 24h em inversores e módulos fotovoltaicos. Em caso de incêndio, acione primeiro o Corpo de Bombeiros pelo 193.
             </p>
             <p>
-              <a href="https://search.google.com/local/writereview?placeid=ChIJC4klaMB5oQcRZhyRQttJqek" target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition">
+              <a href={GOOGLE_REVIEW_LINK} target="_blank" rel="noopener noreferrer" className="hover:text-solar-orange transition">
                 Avaliar a MgS no Google
               </a>
             </p>
@@ -91,7 +92,6 @@ export default function Footer() {
 
       <div className="container mx-auto px-6 mt-8 pt-8 border-t border-white/5 text-center text-xs text-gray-600">
         <p>© 2026 MgS System Solar - Todos os direitos reservados.</p>
-        <p className="mt-2 text-gray-700">CNPJ: 62.612.258/0001-04</p>
       </div>
 
       {/* Modal Jesus */}

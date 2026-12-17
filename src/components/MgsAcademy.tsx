@@ -135,6 +135,62 @@ export default function MgsAcademy() {
       icon: "fa-box-open",
       color: "from-orange-500 to-amber-600"
     }
+,
+    {
+      title: "Kit Homologação Fotovoltaica MgS",
+      subtitle: "Ferramenta Digital",
+      description: "Modelos editáveis em Word para a homologação de microgeração distribuída: memorial descritivo, guia do formulário GD, diagnóstico de consumo, contrato e checklist.",
+      price: "R$ 79,90",
+      priceNote: "Preço atual na Hotmart",
+      link: "https://go.hotmart.com/F109026569H",
+      cta: "Ver na Hotmart",
+      icon: "fa-file-signature",
+      color: "from-lime-400 to-green-600"
+    },
+    {
+      title: "CRM Homologação Enel Ceará MgS",
+      subtitle: "Ferramenta Digital",
+      description: "Ferramenta offline para controlar projetos de homologação fotovoltaica: etapa, protocolo, TRT/ART, checklist de documentos, prazos e pendências.",
+      price: "R$ 99,99",
+      priceNote: "Preço atual na Hotmart",
+      link: "https://go.hotmart.com/K109030652N",
+      cta: "Ver na Hotmart",
+      icon: "fa-tasks",
+      color: "from-violet-400 to-purple-600"
+    },
+    {
+      title: "Biblioteca de Laudos Elétricos MgS",
+      subtitle: "Ferramenta Digital",
+      description: "Modelos editáveis de laudos para profissionais da área elétrica: comissionamento fotovoltaico, termografia, aterramento, SPDA e instalações de baixa tensão.",
+      price: "R$ 149,90",
+      priceNote: "Preço atual na Hotmart",
+      link: "https://go.hotmart.com/O109031902M",
+      cta: "Ver na Hotmart",
+      icon: "fa-clipboard-check",
+      color: "from-red-400 to-rose-600"
+    },
+    {
+      title: "Checklist de Campo MgS",
+      subtitle: "Ferramenta Digital",
+      description: "Checklists offline para celular ou PC: instalação fotovoltaica, manutenção e limpeza, termografia, diagnóstico de inversor e fechamento da visita.",
+      price: "R$ 49,90",
+      priceNote: "Preço atual na Hotmart",
+      link: "https://go.hotmart.com/N109032035H",
+      cta: "Ver na Hotmart",
+      icon: "fa-list-check",
+      color: "from-emerald-400 to-teal-600"
+    },
+    {
+      title: "Calculadora Fio B e Payback MgS",
+      subtitle: "Ferramenta Digital",
+      description: "Calculadora offline para estimar custo do Fio B, economia e payback simples na GD II, na escada da Lei 14.300. Resultado é estimativa, sem promessa de economia.",
+      price: "R$ 49,90",
+      priceNote: "Preço atual na Hotmart",
+      link: "https://go.hotmart.com/J109032250D",
+      cta: "Ver na Hotmart",
+      icon: "fa-calculator",
+      color: "from-fuchsia-400 to-pink-600"
+    }
 
   ];
 

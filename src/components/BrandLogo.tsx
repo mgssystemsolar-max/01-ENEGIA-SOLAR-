@@ -35,10 +35,10 @@ export default function BrandLogo({ className = 'h-12' }: BrandLogoProps) {
     <img
       src={LOGO_MGS_DATA_URI}
       alt="MgS System Solar"
-      width={560}
-      height={256}
+      width={512}
+      height={512}
       onError={() => setImageFailed(true)}
-      className={`${className} w-auto rounded-lg bg-white object-contain shadow-sm`}
+      className={`${className} aspect-square w-auto rounded-full bg-white object-cover shadow-sm`}
     />
   );
 }
