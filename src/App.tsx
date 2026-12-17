@@ -18,7 +18,6 @@ const SolarKnowledge = lazy(() => import('./components/SolarKnowledge'));
 const MgsAcademy = lazy(() => import('./components/MgsAcademy'));
 const Financing = lazy(() => import('./components/Financing'));
 const EquipmentCenter = lazy(() => import('./components/EquipmentCenter'));
-const Catalog = lazy(() => import('./components/Catalog'));
 const FAQ = lazy(() => import('./components/FAQ'));
 const PostSales = lazy(() => import('./components/PostSales'));
 const Emergency = lazy(() => import('./components/Emergency'));
@@ -67,7 +66,6 @@ export default function App() {
         <Contact />
         <MgsAcademy />
         <EquipmentCenter />
-        <Catalog />
         <Footer />
       </Suspense>
 

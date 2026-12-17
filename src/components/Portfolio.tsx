@@ -137,7 +137,7 @@ export default function Portfolio() {
         <div className="flex flex-col items-center gap-6 mt-12">
           <MysteryButton text="Veja a Luz que Inspira Nossas Obras" />
           
-          <a href="https://www.instagram.com/marciogoncalvesda176/" target="_blank" rel="noopener noreferrer" className="inline-block border-2 border-white text-white px-8 py-3 rounded-full font-bold hover:bg-white hover:text-solar-dark transition">
+          <a href="https://www.instagram.com/mgssystemsolar/" target="_blank" rel="noopener noreferrer" className="inline-block border-2 border-white text-white px-8 py-3 rounded-full font-bold hover:bg-white hover:text-solar-dark transition">
             Ver Mais Projetos no Instagram
           </a>
         </div>

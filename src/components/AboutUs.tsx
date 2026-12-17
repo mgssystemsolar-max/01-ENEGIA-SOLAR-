@@ -24,7 +24,7 @@ export default function AboutUs() {
             <div className="mt-6 text-center">
               <p className="text-white font-bold text-lg">Compromisso com você</p>
               <p className="text-gray-400 text-sm">Márcio Gonçalves - Fundador</p>
-              <p className="text-solar-orange font-bold text-xs uppercase mt-1 tracking-wider">Técnico em Eletrotécnica</p>
+              <p className="text-solar-orange font-bold text-xs uppercase mt-1 tracking-wider">Técnico em Eletrotécnica • CRT-02</p>
               <div className="flex flex-wrap justify-center gap-2 mt-3">
                 <span className="text-white text-xs font-bold uppercase tracking-wider inline-flex items-center gap-2 bg-white/10 px-3 py-1 rounded-full">
                   <i className="fas fa-id-card text-solar-orange"></i>
