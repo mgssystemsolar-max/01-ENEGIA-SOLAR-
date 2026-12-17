@@ -90,6 +90,50 @@ export default function MgsAcademy() {
       cta: "Ver na Hotmart",
       icon: "fa-charging-station",
       color: "from-sky-400 to-blue-600"
+    },
+    {
+      title: "CRM MgS System Solar",
+      subtitle: "Ferramenta Digital",
+      description: "CRM offline para integrador solar organizar clientes, propostas e acompanhamento comercial no próprio computador, sem mensalidade.",
+      price: "R$ 99,99",
+      priceNote: "Preço atual na Hotmart",
+      link: "https://go.hotmart.com/H109008767K",
+      cta: "Ver na Hotmart",
+      icon: "fa-users",
+      color: "from-indigo-400 to-violet-600"
+    },
+    {
+      title: "Banco de Dados Módulos e Inversores MgS",
+      subtitle: "Ferramenta Digital",
+      description: "Base organizada de módulos e inversores fotovoltaicos para consultar especificações e apoiar a escolha dos equipamentos do projeto.",
+      price: "R$ 99,99",
+      priceNote: "Preço atual na Hotmart",
+      link: "https://go.hotmart.com/K109009990T",
+      cta: "Ver na Hotmart",
+      icon: "fa-database",
+      color: "from-cyan-400 to-sky-600"
+    },
+    {
+      title: "Biblioteca DWG Fotovoltaica MgS",
+      subtitle: "Ferramenta Digital",
+      description: "Blocos e desenhos DWG para projetos fotovoltaicos, para agilizar a montagem das pranchas e dos diagramas do sistema.",
+      price: "R$ 79,90",
+      priceNote: "Preço atual na Hotmart",
+      link: "https://go.hotmart.com/R109010757Y",
+      cta: "Ver na Hotmart",
+      icon: "fa-drafting-compass",
+      color: "from-rose-400 to-red-600"
+    },
+    {
+      title: "Pacote Completo MgS – Ferramentas Solares",
+      subtitle: "Ferramenta Digital",
+      description: "As ferramentas digitais MgS reunidas em um pacote: planilhas de dimensionamento e híbrido/BESS, bancos de dados, biblioteca DWG e CRM.",
+      price: "R$ 249,90",
+      priceNote: "Preço atual na Hotmart",
+      link: "https://go.hotmart.com/O109010957Y",
+      cta: "Ver na Hotmart",
+      icon: "fa-box-open",
+      color: "from-orange-500 to-amber-600"
     }
 
   ];
