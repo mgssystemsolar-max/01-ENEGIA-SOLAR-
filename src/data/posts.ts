@@ -33,6 +33,35 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: 'limpeza-placas-solares-juazeiro-do-norte-cariri',
+    title:
+      'Limpeza de placas solares em Juazeiro do Norte: placa suja gera menos energia',
+    category: 'Manutenção e limpeza',
+    dateISO: '2026-12-18',
+    image:
+      'https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&q=80&w=800',
+    imageAlt: 'Módulos fotovoltaicos em telhado durante limpeza e manutenção',
+    excerpt:
+      'Poeira e sujeira acumuladas nos módulos derrubam a geração sem o dono perceber. Veja os sinais de que seu sistema precisa de limpeza e por que esse serviço pede técnica e segurança no Cariri.',
+    body: [
+      'Placa suja gera menos. Simples assim. No Cariri, com período seco longo e muita poeira no ar, os módulos fotovoltaicos acumulam sujeira mês após mês, e a geração cai aos poucos — tão aos poucos que muita gente só percebe quando a conta de energia sobe e os créditos diminuem.',
+      'Os sinais mais comuns são geração menor que a de meses parecidos no monitoramento, conta de energia subindo mesmo com sol forte e sujeira visível sobre o vidro dos módulos: poeira, fuligem, folhas, dejetos de pássaros e manchas que a chuva sozinha não remove.',
+      'A limpeza profissional não é só jogar água. É trabalho em telhado, com risco de queda, e sobre um sistema que gera energia elétrica enquanto há luz do sol. Por isso a MgS System Solar faz a limpeza com técnica e segurança, aproveitando a visita para olhar o estado geral dos módulos, da estrutura e das conexões visíveis — problema pequeno descoberto cedo custa menos que falha grande depois.',
+      'Não existe um calendário único que sirva para todo sistema: a necessidade depende do local, da poeira ao redor, da inclinação dos módulos e do que o monitoramento mostra. Quem acompanha a geração percebe a queda e chama a manutenção na hora certa, em vez de esperar o prejuízo aparecer na conta.',
+      'Se o seu sistema está gerando menos que antes, ou você não lembra quando foi a última limpeza e manutenção, chama a MgS System Solar. Atendemos Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres com manutenção, limpeza de módulos, diagnóstico de inversor e plantão de urgência e emergência 24 horas para falhas em inversores e sistemas fotovoltaicos.',
+    ],
+    keywords: [
+      'limpeza de placas solares Juazeiro do Norte',
+      'manutenção sistema solar Cariri',
+      'placa solar suja gera menos',
+      'limpeza de módulos fotovoltaicos',
+    ],
+    city: 'Juazeiro do Norte',
+    ctaLabel: 'Pedir avaliação no WhatsApp',
+    ctaMessage:
+      'Olá, MgS System Solar! Meu sistema solar pode estar precisando de limpeza/manutenção. Quero uma avaliação.',
+  },
+  {
     slug: 'planta-solar-orfa-juazeiro-do-norte-empresa-fechou',
     title:
       'Planta solar órfã em Juazeiro do Norte: a empresa que instalou fechou, e agora?',
