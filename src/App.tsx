@@ -1,4 +1,4 @@
-import React, { Suspense, lazy } from 'react';
+import React, { Suspense, lazy, useEffect } from 'react';
 import Header from './components/Header';
 import Hero from './components/Hero';
 import BackToTop from './components/BackToTop';
@@ -28,6 +28,36 @@ const Footer = lazy(() => import('./components/Footer'));
 const ProjectStatus = lazy(() => import('./components/ProjectStatus'));
 
 export default function App() {
+  // Links vindos do YouTube/Google apontam para seções carregadas sob demanda.
+  // Espera a seção existir e rola até ela, em vez de deixar a pessoa no topo.
+  useEffect(() => {
+    let timer: number | undefined;
+
+    const rolarParaAncora = () => {
+      const id = decodeURIComponent(window.location.hash.replace(/^#/, ''));
+      if (!id) return;
+
+      window.clearInterval(timer);
+      let tentativas = 0;
+      timer = window.setInterval(() => {
+        const elemento = document.getElementById(id);
+        if (elemento) {
+          elemento.scrollIntoView({ behavior: 'auto', block: 'start' });
+          window.clearInterval(timer);
+        } else if (++tentativas >= 60) {
+          window.clearInterval(timer);
+        }
+      }, 100);
+    };
+
+    rolarParaAncora();
+    window.addEventListener('hashchange', rolarParaAncora);
+    return () => {
+      window.clearInterval(timer);
+      window.removeEventListener('hashchange', rolarParaAncora);
+    };
+  }, []);
+
   // Force dark mode to always be true
   const darkMode = true;
 

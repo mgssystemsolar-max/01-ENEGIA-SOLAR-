@@ -80,7 +80,7 @@ export default function Header({ darkMode, toggleDarkMode }: HeaderProps) {
         <a href="#home" className="select-none" aria-label="MgS System Solar - início">
           <BrandLogo className="h-12" />
         </a>
-        <div className="hidden md:flex space-x-4 lg:space-x-6 font-semibold text-xs lg:text-sm uppercase tracking-wider">
+        <div className="hidden md:flex space-x-3 lg:space-x-5 font-semibold text-[11px] lg:text-xs xl:text-sm uppercase tracking-wide whitespace-nowrap">
           {navLinks.map((link) => (
             <a 
               key={link.id}

@@ -133,7 +133,7 @@ export default function EducacaoWeb() {
   const trocarQuiz = (p: Publico) => { setQuizPublico(p); setRespostas(Array(10).fill(null)); };
 
   return (
-    <section id="educacao-web" className="py-20 px-6" aria-label="MgS System Solar Educação Web — Sala de Aula Digital">
+    <section id="educacao-web" className="scroll-mt-24 py-20 px-6" aria-label="MgS System Solar Educação Web — Sala de Aula Digital">
       <div className="container mx-auto max-w-6xl">
         <p className="text-amber-500 font-bold uppercase tracking-widest text-sm">MgS System Solar Educação Web</p>
         <h2 className="text-3xl md:text-5xl font-extrabold mt-2">Sala de Aula Digital: energia solar, teoria e prática</h2>
