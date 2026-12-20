@@ -29,6 +29,7 @@ export default function Header({ darkMode, toggleDarkMode }: HeaderProps) {
         'financiamento',
         'equipamentos',
         'blog', 
+        'educacao-web', 
         'conhecimento', 
         'faq',
         'emergencia'
@@ -65,6 +66,7 @@ export default function Header({ darkMode, toggleDarkMode }: HeaderProps) {
     { id: 'financiamento', label: 'Planos' },
     { id: 'equipamentos', label: 'Equipamentos' },
     { id: 'blog', label: 'Blog' },
+    { id: 'educacao-web', label: 'Educação' },
     { id: 'conhecimento', label: 'Conhecimento' },
     { id: 'faq', label: 'Dúvidas' },
     { id: 'emergencia', label: 'Emergência', isEmergency: true },

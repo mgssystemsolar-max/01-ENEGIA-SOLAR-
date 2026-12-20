@@ -10,6 +10,7 @@ const Certifications = lazy(() => import('./components/Certifications'));
 const RegionalImpact = lazy(() => import('./components/RegionalImpact'));
 const SolarGuide = lazy(() => import('./components/SolarGuide'));
 const Blog = lazy(() => import('./components/Blog'));
+const EducacaoWeb = lazy(() => import('./components/EducacaoWeb'));
 const Portfolio = lazy(() => import('./components/Portfolio'));
 const Testimonials = lazy(() => import('./components/Testimonials'));
 const Expertise = lazy(() => import('./components/Expertise'));
@@ -58,6 +59,7 @@ export default function App() {
         <ProjectStatus />
         <Partners />
         <Blog />
+        <EducacaoWeb />
         <SolarKnowledge />
         <Financing />
         <FAQ />
