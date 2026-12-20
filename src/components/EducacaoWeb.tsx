@@ -143,6 +143,10 @@ export default function EducacaoWeb() {
           homologação Enel Ceará, bateria, wallbox? Cliente final e profissional juntos, com quem instala, mantém
           e homologa em Juazeiro do Norte e no Cariri. Técnico em Eletrotécnica • CRT-02. Confiança é uma conquista.
         </p>
+        <p className="mt-6 flex flex-wrap gap-3">
+          <a href="#planilhas-gratis" className="px-6 py-3 rounded-full bg-amber-500 text-black font-extrabold">Baixar planilhas grátis</a>
+          <a href={YOUTUBE} target="_blank" rel="noopener noreferrer" className="px-6 py-3 rounded-full bg-white/10 font-bold">Aulas grátis no YouTube</a>
+        </p>
 
         <div className="grid md:grid-cols-2 gap-4 mt-8">
           <button onClick={() => setPublico('cliente')} className="text-left rounded-2xl bg-white/5 border border-white/10 p-6 hover:border-amber-500 transition">
