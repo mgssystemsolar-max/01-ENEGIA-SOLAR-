@@ -33,6 +33,37 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: 'inversor-solar-sem-ventilacao-juazeiro-do-norte-cariri',
+    title:
+      'Inversor solar sem ventilação em Juazeiro do Norte: abafado, ele perde vida útil',
+    category: 'Autoridade técnica',
+    dateISO: '2026-12-21',
+    image:
+      'https://images.unsplash.com/photo-1592833159155-c62df1b65634?auto=format&fit=crop&q=80&w=800',
+    imageAlt: 'Técnico inspecionando sistema de energia solar',
+    excerpt:
+      'Caixa fechada, sol direto e poeira acumulada fazem o inversor esquentar, reduzir o rendimento e falhar antes da hora. Veja o que conferir sem abrir o equipamento.',
+    body: [
+      'Inversor abafado perde vida útil. O equipamento converte a energia dos módulos e, nesse trabalho, gera calor: ele precisa de espaço livre ao redor para dissipar esse calor e funcionar dentro da faixa prevista pelo fabricante. Quando fica preso em caixa fechada, encostado em parede quente, sob sol direto ou coberto de poeira, a temperatura interna sobe.',
+      'Com calor excessivo, o inversor pode reduzir a potência para se proteger, apresentar alarmes recorrentes ou desligar nos horários de maior geração — justamente quando o sistema deveria entregar mais. Repetido por meses, esse esforço encurta a vida útil dos componentes internos.',
+      'O que você pode conferir sem mexer em nada elétrico: se há espaço livre ao redor do equipamento, se algo foi encostado ou guardado junto dele, se o local pega sol direto nas horas mais quentes e se há poeira acumulada sobre a carcaça e nas aberturas de ventilação. Não abra o inversor, não remova tampas e não mexa em cabos ou conectores: há tensão dos módulos mesmo com o sistema desligado da rede.',
+      'Se o aplicativo mostra alarme de temperatura, queda de geração nos horários de pico ou desligamentos repetidos, o caminho é diagnóstico técnico: conferência do local de instalação, da ventilação, das conexões e do histórico de alarmes, com correção do que estiver fora do previsto para o equipamento.',
+      'Perguntas frequentes: Posso só colocar um ventilador apontado para o inversor? Isso não corrige instalação abafada e pode mascarar o problema. O certo é avaliar o local, os afastamentos e a causa do aquecimento. Posso limpar a poeira com pano úmido? Não jogue água nem passe pano úmido em equipamento elétrico. Poeira acumulada e ventilação obstruída são itens de manutenção técnica.',
+      'Quer uma avaliação do seu sistema? Fale com a MgS System Solar no WhatsApp (88) 98836-0143. Atendemos Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres, com urgência e emergência 24 horas para falhas em inversores e módulos. Em caso de incêndio, acione primeiro o Corpo de Bombeiros pelo 193.',
+    ],
+    keywords: [
+      'inversor solar sem ventilação',
+      'inversor esquentando',
+      'manutenção de inversor Juazeiro do Norte',
+      'alarme de temperatura inversor',
+      'manutenção solar no Cariri',
+    ],
+    city: 'Juazeiro do Norte',
+    ctaLabel: 'Avaliar meu inversor no WhatsApp',
+    ctaMessage:
+      'Olá, MgS System Solar! Li o artigo sobre inversor sem ventilação e quero uma avaliação do meu sistema. Moro em ___ e o inversor apresenta: ___.',
+  },
+  {
     slug: 'limpeza-placas-solares-juazeiro-do-norte-cariri',
     title:
       'Limpeza de placas solares em Juazeiro do Norte: placa suja gera menos energia',
