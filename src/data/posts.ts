@@ -33,6 +33,38 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: 'wallbox-tomada-comum-extensao-juazeiro-do-norte-cariri',
+    title:
+      'Carro elétrico na tomada comum em Juazeiro do Norte? O risco da extensão e o circuito do wallbox',
+    category: 'Wallbox e carregador EV',
+    dateISO: '2026-12-25',
+    image:
+      'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&q=80&w=800',
+    imageAlt: 'Carro elétrico conectado a carregador wallbox',
+    excerpt:
+      'Carregar o carro elétrico na tomada comum, com extensão, parece prático, mas a recarga é carga contínua por horas e pode aquecer cabo, tomada e conexão. Entenda por que o wallbox pede circuito dedicado, DR/DPS e aterramento conforme a NBR 17019.',
+    body: [
+      'Feliz Natal, Cariri. A dica de hoje é de segurança para quem já tem, ou está pensando em ter, carro elétrico: carregar na tomada comum da garagem, ainda mais com extensão, parece a solução mais simples, mas é justamente aí que mora o risco.',
+      'A recarga de um veículo elétrico não é igual a ligar um aparelho qualquer por alguns minutos. É carga contínua, por horas seguidas. Cabo fino, extensão enrolada, tomada antiga ou conexão frouxa esquentam nesse regime, e aquecimento em instalação elétrica é sinal de alerta: pode danificar a tomada, o cabo e, no limite, virar risco de incêndio.',
+      'O wallbox resolve isso do jeito certo: circuito dedicado, dimensionado para a potência do carregador e para a rede da casa ou da empresa, com proteções adequadas, como DR e DPS, aterramento conferido e instalação conforme a NBR 17019, a norma que trata da instalação de pontos de recarga de veículos elétricos.',
+      'Antes de instalar, vale conferir alguns pontos: a capacidade do quadro e da ligação (monofásica, bifásica ou trifásica), a distância entre o quadro e a vaga, o caminho do cabo e, em condomínio, a autorização e a forma de medição. É essa avaliação que define qual carregador faz sentido para o seu uso, sem promessa de tempo de recarga fechado, porque ele depende da potência do equipamento, da rede e da bateria do veículo.',
+      'Quem já tem energia solar pode ainda integrar o wallbox ao sistema fotovoltaico, carregando o carro com a energia gerada no próprio telhado durante o dia. O dimensionamento dessa integração é feito caso a caso, a partir do consumo da casa e do uso do veículo.',
+      'A MgS System Solar vende e instala wallbox em Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres, com avaliação do quadro, circuito dedicado e proteções conferidas na entrega. Também atendemos urgência e emergência 24 horas para falhas em inversores e sistemas fotovoltaicos; em caso de incêndio, acione primeiro o Corpo de Bombeiros pelo 193.',
+      'Quer instalar um carregador com segurança na sua casa ou empresa? Fale com a MgS System Solar no WhatsApp (88) 98836-0143 e informe sua cidade e o modelo do veículo.',
+    ],
+    keywords: [
+      'wallbox Juazeiro do Norte',
+      'carregador carro elétrico Cariri',
+      'instalar wallbox NBR 17019',
+      'carro elétrico tomada comum risco',
+      'circuito dedicado wallbox',
+    ],
+    city: 'Juazeiro do Norte',
+    ctaLabel: 'Pedir avaliação de wallbox no WhatsApp',
+    ctaMessage:
+      'Olá, MgS System Solar! Quero uma avaliação para instalar wallbox/carregador de carro elétrico. Moro em ___.',
+  },
+  {
     slug: 'inversor-solar-sem-ventilacao-juazeiro-do-norte-cariri',
     title:
       'Inversor solar sem ventilação em Juazeiro do Norte: abafado, ele perde vida útil',
