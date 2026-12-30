@@ -33,6 +33,37 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: 'homologacao-sistema-solar-enel-juazeiro-do-norte-cariri',
+    title:
+      'Homologação de sistema solar na Enel em Juazeiro do Norte: por que regularizar e como funciona',
+    category: 'Homologação e projeto',
+    dateISO: '2026-12-30',
+    image:
+      'https://images.unsplash.com/photo-1592833159155-c62df1b65634?auto=format&fit=crop&q=80&w=800',
+    imageAlt: 'Técnico inspecionando sistema de energia solar',
+    excerpt:
+      'Sistema instalado sem homologação não gera crédito direito e pode dar dor de cabeça. Entenda o que é a homologação junto à Enel, o que ela regulariza e como a MgS cuida do projeto no Cariri.',
+    body: [
+      'Seu sistema já está homologado na Enel? Muita gente instala as placas, liga o inversor e acha que está tudo resolvido. Não está: sem homologação, o sistema não está regularizado junto à distribuidora, a energia injetada na rede não vira crédito direito na conta e a situação pode gerar dor de cabeça com a concessionária.',
+      'Homologar é o processo de aprovar o sistema de microgeração junto à Enel: projeto elétrico, documentos do responsável técnico, dados dos equipamentos e conferência da instalação. É esse processo que autoriza o sistema a injetar energia na rede e compensar o consumo com créditos, dentro das regras vigentes de geração distribuída.',
+      'Sinais de que vale conferir sua situação: você não sabe se a empresa que instalou concluiu o processo; a conta não mostra créditos de energia injetada; o sistema foi ampliado ou trocou de inversor depois da aprovação original; ou a empresa que instalou fechou e ninguém acompanhou a regularização. Ampliação e troca de equipamento também precisam estar refletidas no processo.',
+      'Na MgS System Solar, o projeto e a homologação são tratados com conferência documento por documento, com responsável técnico em eletrotécnica (CRT-02), atendendo Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres. Sem promessa milagrosa de prazo ou aprovação: processo certo, dado conferido e acompanhamento até a conclusão.',
+      'Perguntas frequentes: Posso homologar sistema instalado por outra empresa? Sim, depois de conferir a instalação e a documentação dos equipamentos. Sistema sem homologação gera economia? Ele pode reduzir o consumo instantâneo, mas sem regularização a injeção não é compensada direito e há risco de notificação. O que preciso para começar? Conta de energia recente e, se tiver, nota e dados dos equipamentos instalados.',
+      'Quer regularizar ou só conferir se está tudo certo? Fale com a MgS System Solar no WhatsApp (88) 98836-0143 e informe sua cidade.',
+    ],
+    keywords: [
+      'homologação energia solar Enel',
+      'homologação sistema solar Juazeiro do Norte',
+      'regularizar sistema fotovoltaico Cariri',
+      'projeto solar homologado',
+      'créditos energia injetada',
+    ],
+    city: 'Juazeiro do Norte',
+    ctaLabel: 'Regularizar meu sistema',
+    ctaMessage:
+      'Olá, MgS! Quero conferir/regularizar a homologação do meu sistema solar na Enel.',
+  },
+  {
     slug: 'inversor-parou-alarme-emergencia-24-horas-cariri',
     title:
       'Inversor solar com alarme em Juazeiro do Norte: o que fazer e quando chamar emergência 24h',
