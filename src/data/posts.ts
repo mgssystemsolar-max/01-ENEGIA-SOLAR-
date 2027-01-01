@@ -33,6 +33,36 @@ export interface BlogPost {
 
 export const posts: BlogPost[] = [
   {
+    slug: 'planilhas-gratis-energia-solar-hibrido-bess-normas-eletricas',
+    title:
+      'Planilhas grátis de energia solar: sistema híbrido, baterias BESS e normas elétricas',
+    category: 'Planilhas grátis e educação',
+    dateISO: '2027-01-01',
+    image:
+      'https://images.unsplash.com/photo-1592833159155-c62df1b65634?auto=format&fit=crop&q=80&w=800',
+    imageAlt: 'Técnico inspecionando sistema de energia solar',
+    excerpt:
+      'Baixe sem cadastro as planilhas gratuitas da MgS System Solar: dimensionamento de sistema híbrido e baterias BESS e normas elétricas e solares na prática, com Sala de Aula Digital e teste com nota.',
+    body: [
+      '2027 começa sem chute. A MgS System Solar liberou duas planilhas gratuitas para quem quer conferir dimensionamento e norma antes da obra: dimensionamento de sistema híbrido e baterias BESS e normas elétricas e solares na prática. O download é sem cadastro, na seção Planilhas Grátis desta página.',
+      'A planilha de sistema híbrido e baterias ajuda a organizar cargas prioritárias, autonomia desejada e capacidade do banco de baterias, em vez de dimensionar no chute. Bateria que não segura a carga essencial na falta de energia é retrabalho: a conta vem antes da compra.',
+      'A planilha de normas elétricas e solares reúne na prática os pontos de conferência que mais aparecem em campo, para o integrador e para o cliente entenderem o que deve ser verificado em projeto e instalação. Norma citada e dado conferido valem mais que opinião.',
+      'Na mesma página você entra na Sala de Aula Digital, faz o teste com nota de 0 a 10 e confere onde está o seu conhecimento. Aprender de verdade é o caminho: o que ninguém te fala, aqui você aprende.',
+      'Quer que a MgS confira o seu dimensionamento fotovoltaico? Fale no WhatsApp da empresa (88) 98836-0143. Atendimento em Juazeiro do Norte, Crato, Barbalha, Missão Velha e Milagres: projeto, instalação, homologação Enel CE, manutenção, sistema híbrido com baterias e wallbox.',
+    ],
+    keywords: [
+      'planilhas grátis energia solar',
+      'dimensionamento sistema híbrido baterias BESS',
+      'normas elétricas e solares',
+      'Sala de Aula Digital MgS',
+      'energia solar Juazeiro do Norte',
+    ],
+    city: 'Juazeiro do Norte',
+    ctaLabel: 'Quero as planilhas grátis',
+    ctaMessage:
+      'Quero baixar as planilhas grátis da MgS',
+  },
+  {
     slug: 'homologacao-sistema-solar-enel-juazeiro-do-norte-cariri',
     title:
       'Homologação de sistema solar na Enel em Juazeiro do Norte: por que regularizar e como funciona',
